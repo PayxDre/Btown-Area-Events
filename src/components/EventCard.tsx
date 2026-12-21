@@ -1,113 +1,72 @@
-import { format } from "date-fns";
-import type { EventData } from "@/types";
+"use client";
+import { createElement } from "react";
+import { Baby, Bike, Beer, BookOpen, Car, Flame, Heart, Landmark, Music, Palette, PartyPopper, Snowflake, Sprout, Star, TrainFront, Trees, Utensils, Accessibility, type LucideIcon } from "lucide-react";
+import { AGE_GROUPS, SETTINGS, STATUSES, TICKET_STATUSES, labelOf, townOf } from "@/lib/constants";
+import { mapsUrl } from "@/lib/geo";
+import { fmtWhen } from "@/lib/time";
+import type { Drive, EventView } from "@/lib/types";
 
-const AGE_GROUP_COLORS: Record<string, string> = {
-  baby: "bg-pink-100 text-pink-700 border-pink-200",
-  toddler: "bg-purple-100 text-purple-700 border-purple-200",
-  preschool: "bg-indigo-100 text-indigo-700 border-indigo-200",
-  kid: "bg-emerald-100 text-emerald-700 border-emerald-200",
-  teen: "bg-amber-100 text-amber-700 border-amber-200",
-  adult: "bg-rose-100 text-rose-700 border-rose-200",
-  family: "bg-sky-100 text-sky-700 border-sky-200",
+const ICONS: Record<string, LucideIcon> = {
+  festivals: PartyPopper, "live-music": Music, crafts: Palette, play: Baby, "trains-rides": TrainFront, "fire-company": Flame, "farms-markets": Sprout,
+  museums: Landmark, "food-family": Utensils, "food-adult": Beer, parks: Trees, seasonal: Snowflake, sensory: Accessibility, "youth-sports": Bike, library: BookOpen,
 };
+export const iconFor = (e: EventView) => ICONS[e.categories[0]] ?? PartyPopper;
 
-const AGE_GROUP_LABELS: Record<string, string> = {
-  baby: "Baby",
-  toddler: "Toddler",
-  preschool: "Pre-K",
-  kid: "Kids",
-  teen: "Teen",
-  adult: "Adult",
-  family: "Family",
-};
-
-export default function EventCard({ event }: { event: EventData }) {
-  const startDate = new Date(event.startDate);
-  const endDate = event.endDate ? new Date(event.endDate) : null;
-
-  const dateStr = format(startDate, "EEE, MMM d");
-  const timeStr = event.allDay
-    ? "All Day"
-    : `${format(startDate, "h:mm a")}${endDate ? ` - ${format(endDate, "h:mm a")}` : ""}`;
-
+/** A real photo, or an honest typographic header. Never a stock picture. */
+export function Visual({ e, big }: { e: EventView; big?: boolean }) {
+  const box = big ? "aspect-[16/9]" : "aspect-[16/8]";
+  if (e.imageUrl) return (
+    <figure className={`relative overflow-hidden bg-line ${box}`}>
+      {/* eslint-disable-next-line @next/next/no-img-element -- already resized to WebP on upload */}
+      <img src={e.imageUrl} alt={`${e.title} at ${e.venueName}`} loading="lazy" className={`size-full ${big ? "object-contain" : "object-cover"}`} />
+      {big && e.imageCredit && <figcaption className="absolute right-0 bottom-0 bg-ink/75 px-2 py-0.5 text-xs text-white">{e.imageCredit}</figcaption>}
+    </figure>
+  );
   return (
-    <div className="bg-white rounded-2xl border border-slate-200 p-5 card-hover group">
-      <div className="flex gap-4">
-        {/* Date badge */}
-        <div className="hidden sm:flex flex-col items-center justify-center w-14 h-14 rounded-xl bg-gradient-to-br from-indigo-50 to-purple-50 border border-indigo-100 shrink-0">
-          <span className="text-xs font-bold text-indigo-600 uppercase leading-none">
-            {format(startDate, "MMM")}
-          </span>
-          <span className="text-lg font-extrabold text-slate-800 leading-none mt-0.5">
-            {format(startDate, "d")}
-          </span>
-        </div>
-
-        {/* Content */}
-        <div className="flex-1 min-w-0">
-          <div className="flex items-start justify-between gap-2">
-            <h3 className="font-bold text-slate-800 text-base leading-snug group-hover:text-indigo-600 transition-colors">
-              {event.sourceUrl ? (
-                <a
-                  href={event.sourceUrl}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  {event.title}
-                </a>
-              ) : (
-                event.title
-              )}
-            </h3>
-            {event.isFree && (
-              <span className="shrink-0 inline-flex items-center px-2 py-0.5 rounded-lg text-xs font-bold bg-emerald-100 text-emerald-700 border border-emerald-200">
-                FREE
-              </span>
-            )}
-          </div>
-
-          <div className="mt-1.5 flex flex-wrap items-center gap-x-3 gap-y-1 text-sm text-slate-500">
-            <span className="inline-flex items-center gap-1">
-              <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-              </svg>
-              {timeStr}
-            </span>
-            <span className="text-slate-300">|</span>
-            <span>{dateStr}</span>
-          </div>
-
-          {event.venueName && (
-            <p className="mt-1 text-sm text-slate-400 inline-flex items-center gap-1">
-              <svg className="w-3.5 h-3.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" />
-                <path strokeLinecap="round" strokeLinejoin="round" d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" />
-              </svg>
-              {event.venueName}
-            </p>
-          )}
-
-          {event.description && (
-            <p className="mt-2 text-sm text-slate-500 line-clamp-2 leading-relaxed">
-              {event.description}
-            </p>
-          )}
-
-          <div className="mt-3 flex flex-wrap items-center gap-1.5">
-            {event.ageGroups.map((group) => (
-              <span
-                key={group}
-                className={`inline-block px-2.5 py-0.5 rounded-lg text-xs font-semibold border ${AGE_GROUP_COLORS[group] || "bg-slate-100 text-slate-700 border-slate-200"}`}
-              >
-                {AGE_GROUP_LABELS[group] || group}
-              </span>
-            ))}
-            <span className="ml-auto text-xs text-slate-300 font-medium">
-              via {event.source.replace(/_/g, " ")}
-            </span>
-          </div>
-        </div>
-      </div>
+    <div className={`relative flex items-end overflow-hidden p-4 text-white ${big ? "min-h-40" : "min-h-24"}`} style={{ background: townOf(e.town).color }} aria-hidden>
+      {createElement(iconFor(e), { className: "absolute -top-3 -right-3 size-32 opacity-20", strokeWidth: 1.25 })}
+      <span className={`relative max-w-[80%] font-display leading-tight font-bold ${big ? "text-2xl" : "text-lg"}`}>{e.venueName}</span>
     </div>
+  );
+}
+export const TownPill = ({ town }: { town: string }) => <span className="rounded-full px-2.5 py-0.5 text-xs font-bold text-white" style={{ background: townOf(town).color }}>{townOf(town).label}</span>;
+export function StatusBadge({ e }: { e: EventView }) {
+  const bad = ["sold_out", "weather_postponed", "cancelled"].includes(e.status);
+  const cls = bad ? "bg-red text-white" : e.status === "check_source" ? "bg-goldsoft text-[#6b4a00]" : "bg-mint text-spruce";
+  return <span className={`rounded-full px-2.5 py-0.5 text-xs font-bold ${cls}`}>{labelOf(STATUSES, e.status)}</span>;
+}
+export const DriveLabel = ({ d }: { d?: Drive }) => <span className="inline-flex items-center gap-1.5"><Car className="size-4 shrink-0" aria-hidden />{d ? `${d.minutes} min · ${d.miles} mi` : "Drive time unavailable"}</span>;
+
+export interface CardProps { e: EventView; drive?: Drive; saved: boolean; onSave: () => void; onOpen: () => void; compact?: boolean; label?: string; openNote?: string | null }
+export function EventCard({ e, drive, saved, onSave, onOpen, compact, label, openNote }: CardProps) {
+  return (
+    <article className="relative flex h-full flex-col overflow-hidden rounded-xl border border-line bg-card">
+      {label ? <p className="flex items-center gap-1.5 bg-gold px-4 py-1.5 text-sm font-bold"><Star className="size-4" aria-hidden />{label}</p> : null}
+      {!compact && <Visual e={e} />}
+      <div className="flex flex-1 flex-col gap-2 p-4">
+        <div className="flex flex-wrap items-center gap-1.5 pr-10">
+          <TownPill town={e.town} />
+          {e.isStanding ? <span className="rounded-full border border-ink px-2.5 py-0.5 text-xs font-bold">Standing Option</span> : null}
+          {(!e.isStanding || e.status !== "confirmed") && <StatusBadge e={e} />}
+          {e.sellOutRisk && e.status !== "sold_out" && <span className="rounded-full bg-red/10 px-2.5 py-0.5 text-xs font-bold text-red">May sell out</span>}
+          {e.editorsPick && !label && <span className="rounded-full bg-gold px-2.5 py-0.5 text-xs font-bold">Editor&apos;s Pick</span>}
+        </div>
+        <h3 className="text-lg leading-snug font-bold">
+          <a href={`/events/${e.slug}`} onClick={(ev) => { if (!ev.metaKey && !ev.ctrlKey && !ev.shiftKey) { ev.preventDefault(); onOpen(); } }} className="underline-offset-4 hover:underline">{e.title}</a>
+        </h3>
+        <p className="text-sm font-semibold">{e.isStanding ? e.hoursNote ?? "Check hours before you go" : fmtWhen(e)}</p>
+        {openNote && <p className="text-sm font-semibold text-red">{openNote}</p>}
+        <p className="text-sm text-soft"><a href={mapsUrl(e.venueName, e.address)} target="_blank" rel="noopener" className="underline decoration-line underline-offset-4 hover:decoration-ink">{e.venueName}</a></p>
+        {!compact && <p className="line-clamp-3 text-sm text-soft">{e.description}</p>}
+        <div className="mt-auto flex flex-wrap gap-x-4 gap-y-1 pt-1 text-sm">
+          <DriveLabel d={drive} />
+          <span className="font-semibold">{e.costLabel}</span>
+        </div>
+        {!compact && <p className="text-xs text-soft">{labelOf(SETTINGS, e.setting)} · {labelOf(TICKET_STATUSES, e.ticketStatus)} · {e.ageGroups.map((a) => labelOf(AGE_GROUPS, a)).join(", ")}</p>}
+      </div>
+      <button type="button" onClick={onSave} aria-pressed={saved} aria-label={saved ? `Remove ${e.title} from saved` : `Save ${e.title}`} className={`absolute right-2 grid size-11 place-items-center rounded-full border border-line bg-card ${label ? "top-10" : "top-2"}`}>
+        <Heart className={`size-5 ${saved ? "fill-red text-red" : ""}`} aria-hidden />
+      </button>
+    </article>
   );
 }

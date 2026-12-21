@@ -1,73 +1,37 @@
-export interface GeoResult {
-  lat: number;
-  lng: number;
-  displayName: string;
-  city: string;
-  state: string;
+import { TOWNS, TOWN_IDS, type TownId } from "./constants";
+
+/** Guardrail only. Straight-line distance is never shown to visitors. */
+function milesFrom(lat1: number, lng1: number, lat2: number, lng2: number) {
+  const r = Math.PI / 180;
+  const a = Math.sin(((lat2 - lat1) * r) / 2) ** 2 + Math.cos(lat1 * r) * Math.cos(lat2 * r) * Math.sin(((lng2 - lng1) * r) / 2) ** 2;
+  return 3958.8 * 2 * Math.asin(Math.sqrt(a));
+}
+export const MAX_MILES_FROM_TOWN = 5.5;
+export const inCoverageArea = (lat: number, lng: number) =>
+  TOWNS.some((t) => milesFrom(lat, lng, t.lat, t.lng) <= MAX_MILES_FROM_TOWN);
+
+const ZIPS = new Set<string>(TOWNS.map((t) => t.zip));
+// Mailing cities that may appear on addresses inside the three towns' shared communities.
+const LOCAL_CITIES = new Set<string>([...TOWN_IDS, "new hanover", "new hanover township", "douglass", "douglassville", "douglass township", "douglass twp",
+  "colebrookdale", "colebrookdale township", "upper pottsgrove", "lower pottsgrove", "west pottsgrove", "pottsgrove", "stowe", "sanatoga"]);
+
+/** Reads the city out of "…, City, PA 19xxx", so "Reading Ave, Boyertown" is never mistaken for Reading. */
+export function parseAddress(address: string): { city: string | null; zip: string | null } {
+  const zip = /\b(?:PA|Pennsylvania)\.?,?\s+(\d{5})(?:-\d{4})?\b/i.exec(address)?.[1] ?? /\b(\d{5})(?:-\d{4})?\s*(?:,?\s*(?:US|USA|United States))?\s*$/i.exec(address)?.[1] ?? null;
+  const city = /(?:^|,)\s*([A-Za-z .'-]+?)\s*,?\s+(?:PA|Pennsylvania)\b/i.exec(address)?.[1]?.trim().toLowerCase() ?? null;
+  return { city, zip };
 }
 
-export async function geocode(query: string): Promise<GeoResult | null> {
-  const url = new URL("https://nominatim.openstreetmap.org/search");
-  url.searchParams.set("q", query);
-  url.searchParams.set("format", "json");
-  url.searchParams.set("limit", "1");
-  url.searchParams.set("addressdetails", "1");
-
-  const res = await fetch(url.toString(), {
-    headers: { "User-Agent": "BtownAreaEvents/1.0" },
-  });
-
-  if (!res.ok) return null;
-
-  const data = await res.json();
-  if (!data.length) return null;
-
-  const result = data[0];
-  const addr = result.address || {};
-
-  return {
-    lat: parseFloat(result.lat),
-    lng: parseFloat(result.lon),
-    displayName: result.display_name,
-    city: addr.city || addr.town || addr.village || addr.county || query,
-    state: addr.state || "",
-  };
+export function checkLocation(e: { town: string; address: string; lat?: number | null; lng?: number | null; knownVenue?: boolean }): string[] {
+  const errors: string[] = [];
+  if (!TOWN_IDS.includes(e.town as TownId)) errors.push(`town must be one of ${TOWN_IDS.join(", ")}`);
+  if (e.lat != null && e.lng != null && !inCoverageArea(e.lat, e.lng)) errors.push("coordinates are outside the Boyertown / Gilbertsville / Pottstown area");
+  if (e.knownVenue) return errors; // vetted border venues such as Norco Fire Co. (19465)
+  const { city, zip } = parseAddress(e.address);
+  if (zip && !ZIPS.has(zip)) errors.push(`ZIP ${zip} is outside 19512 / 19525 / 19464`);
+  else if (!zip && city && !LOCAL_CITIES.has(city)) errors.push(`"${city}" is outside the three towns`);
+  else if (!zip && !city && (e.lat == null || e.lng == null)) errors.push("address needs a city or ZIP, or send lat/lng");
+  return errors;
 }
-
-export function haversineDistance(
-  lat1: number,
-  lon1: number,
-  lat2: number,
-  lon2: number
-): number {
-  const R = 3959; // Earth radius in miles
-  const dLat = toRad(lat2 - lat1);
-  const dLon = toRad(lon2 - lon1);
-  const a =
-    Math.sin(dLat / 2) * Math.sin(dLat / 2) +
-    Math.cos(toRad(lat1)) *
-      Math.cos(toRad(lat2)) *
-      Math.sin(dLon / 2) *
-      Math.sin(dLon / 2);
-  const c = 2 * Math.atan2(Math.sqrt(a), Math.sqrt(1 - a));
-  return R * c;
-}
-
-function toRad(deg: number): number {
-  return (deg * Math.PI) / 180;
-}
-
-export function getBoundingBox(
-  lat: number,
-  lng: number,
-  radiusMiles: number
-): { minLat: number; maxLat: number; minLng: number; maxLng: number } {
-  const latDelta = radiusMiles / 69.0;
-  const lngDelta = radiusMiles / (69.0 * Math.cos(toRad(lat)));
-  return {
-    minLat: lat - latDelta,
-    maxLat: lat + latDelta,
-    minLng: lng - lngDelta,
-    maxLng: lng + lngDelta,
-  };
-}
+export const mapsUrl = (venue: string, address: string) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${venue} ${address}`.trim()).replace(/%20/g, "+")}`;

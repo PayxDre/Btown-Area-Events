@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Three Towns
 
-## Getting Started
+Events and things to do in Boyertown (19512), Gilbertsville (19525) and Pottstown (19464), PA. Nothing from farther away.
 
-First, run the development server:
+Next.js 16, TypeScript, Tailwind, Postgres with Drizzle, Supabase Storage, Leaflet, OSRM, Open-Meteo, Resend. The server never scrapes: events arrive through an API-key-protected endpoint, the public form, or `/admin`.
+
+## Run it locally
 
 ```bash
+npm install
+cp .env.example .env.local   # fill in DATABASE_URL, INGEST_API_KEY, ADMIN_PASSWORD, SESSION_SECRET
+npm run db:migrate && npm run db:seed
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Checks: `npm test`, `npm run typecheck`, `npm run lint`, and `bash scripts/smoke.sh` against a running local server.
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Put it online
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+1. **Supabase**: create a project. Copy the *Transaction pooler* connection string, the project URL, and the secret (service role) key.
+2. **Vercel**: import this repository and set the branch. Add the environment variables from `.env.example`. Deploy.
 
-## Learn More
+The first deploy creates the tables and loads the starting venues. The photo bucket is created on the first upload. Every table has row-level security on with no policies, so Supabase's public API can't read it.
 
-To learn more about Next.js, take a look at the following resources:
+Email is off until `RESEND_API_KEY` and `DIGEST_FROM` are set. Sending is a button in `/admin`; nothing is emailed automatically.
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+The default routing server is OSRM's public demo. It is fine for this size because every result is cached. Set `MAPBOX_TOKEN` or `OSRM_URL` if traffic grows.
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## Ingest API
 
-## Deploy on Vercel
+All calls need `Authorization: Bearer $INGEST_API_KEY`.
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+| Call | What it does |
+|---|---|
+| `GET /api/ingest/upcoming?days=30` | Everything listed or waiting, plus known venues |
+| `POST /api/ingest/upload-image` | Multipart `file` or JSON `image_base64`, up to 4 MB. Returns `url` |
+| `POST /api/ingest/events` | JSON array, up to 100. Waits in `/admin` unless `?autoPublish=true` |
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+It refuses places outside the three towns, past dates, Yelp links and hotlinked photos. The same event sent twice updates one listing. Fields a person edited in `/admin` are never overwritten, and rejected events stay rejected.
+
+Field list and scouting steps: [docs/SCOUTING.md](docs/SCOUTING.md).
