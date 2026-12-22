@@ -815,6 +815,96 @@
   "updatedAt": "2026-12-22T11:06:44.123Z"
  },
  {
+  "title": "Christmas Cake Pop Sale at One Bite Bakery",
+  "town": "boyertown",
+  "startTime": "2026-12-22T05:00:00.000Z",
+  "endTime": "2026-12-25T04:59:00.000Z",
+  "allDay": true,
+  "venueName": "One Bite Bakery LLC",
+  "address": "2 Brookview Dr, Boyertown, PA 19512",
+  "lat": null,
+  "lng": null,
+  "setting": "indoor",
+  "costLabel": "Free to stop in, pay for treats",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "seasonal",
+   "food-family"
+  ],
+  "timeWindows": [
+   "flexible"
+  ],
+  "description": "One Bite Bakery is selling Christmas cake pops and treats through December 24. Daily hours aren't clear, so message them before you drive over.",
+  "sourceUrl": "https://www.facebook.com/events/1936398884017243/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "768e1893-1348-4227-874a-9bf9cb77f720",
+  "slug": "christmas-cake-pop-sale-at-one-bite-bakery-2026-12-22-632067",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
+  "title": "Twelfth Night Tours at Pottsgrove Manor",
+  "town": "pottstown",
+  "startTime": "2026-12-22T05:00:00.000Z",
+  "endTime": "2027-01-11T04:59:00.000Z",
+  "allDay": true,
+  "venueName": "Pottsgrove Manor",
+  "address": "100 W King St, Pottstown, PA 19464",
+  "lat": 40.2479868,
+  "lng": -75.6596345,
+  "setting": "indoor",
+  "costLabel": "Free in past years, $2 donation suggested",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "museums",
+   "seasonal"
+  ],
+  "timeWindows": [
+   "flexible"
+  ],
+  "description": "See a 1750s house decorated for an 18th-century Christmas. Open 10 AM to 4 PM on December 22 and 23, and tours run through January 10. In past years it was closed Mondays, Christmas Eve and Day, and New Year's Eve and Day, so check hours first.",
+  "sourceUrl": "https://www.facebook.com/events/1916413429010527/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "ea75b760-f702-47c5-9ca1-acda830bc5e0",
+  "slug": "twelfth-night-tours-at-pottsgrove-manor-2026-12-22-1be1f3",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
   "title": "All Ages Line Dancing with Boot Scootin Becky",
   "town": "pottstown",
   "startTime": "2026-12-22T23:30:00.000Z",
@@ -952,6 +1042,50 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Trivia Night at Artillery Brewing",
+  "town": "pottstown",
+  "startTime": "2026-12-23T00:00:00.000Z",
+  "endTime": "2026-12-23T03:00:00.000Z",
+  "allDay": false,
+  "venueName": "Artillery Brewing",
+  "address": "305 E High St, Pottstown, PA 19464",
+  "lat": null,
+  "lng": null,
+  "setting": "indoor",
+  "costLabel": "Free to play, $5 pints for players",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Evening trivia at the downtown taproom. The brewery has listed its hours as Wednesday to Sunday, so confirm this Tuesday night before you go.",
+  "sourceUrl": "https://www.facebook.com/events/764781673356941/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "102931f6-1412-4523-a796-ffe1bc8c1219",
+  "slug": "trivia-night-at-artillery-brewing-2026-12-22-e65e7d",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
   "title": "Film Screening: Rekindled for Christmas",
   "town": "pottstown",
   "startTime": "2026-12-24T00:00:00.000Z",
@@ -997,6 +1131,51 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Christmas Eve Worship at St. John's Lutheran",
+  "town": "boyertown",
+  "startTime": "2026-12-24T20:00:00.000Z",
+  "endTime": null,
+  "allDay": false,
+  "venueName": "St. John's Lutheran Church",
+  "address": "45 N Reading Ave, Boyertown, PA 19512",
+  "lat": 40.334952,
+  "lng": -75.63643,
+  "setting": "indoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "seasonal",
+   "live-music"
+  ],
+  "timeWindows": [
+   "late-afternoon"
+  ],
+  "description": "A 3 PM service with organ, violin and harp. There's also an 8 PM candlelight service that night and a Christmas Day service.",
+  "sourceUrl": "https://www.facebook.com/events/1177191881463692/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "1bbb5584-e591-48d5-88cb-aa1c00690acf",
+  "slug": "christmas-eve-worship-at-st-johns-lutheran-2026-12-24-f5ba98",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
   "title": "Christmas Eve Candlelight Service at 242 Community Church",
   "town": "boyertown",
   "startTime": "2026-12-24T21:00:00.000Z",
@@ -1039,6 +1218,50 @@
   "lockedFields": [],
   "createdAt": "2026-12-22T11:06:44.123Z",
   "updatedAt": "2026-12-22T11:06:44.123Z"
+ },
+ {
+  "title": "Christmas Eve Service at The Village Church",
+  "town": "pottstown",
+  "startTime": "2026-12-25T00:00:00.000Z",
+  "endTime": "2026-12-25T01:30:00.000Z",
+  "allDay": false,
+  "venueName": "The Village Church Pottstown",
+  "address": "1045 Beech St, Pottstown, PA 19464",
+  "lat": 40.2464439,
+  "lng": -75.6227042,
+  "setting": "indoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "seasonal"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "An evening Christmas Eve service on Beech Street, about an hour and a half long.",
+  "sourceUrl": "https://www.facebook.com/events/1492777429717111/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "129a3a65-bb30-40d7-adf4-db3ad16009aa",
+  "slug": "christmas-eve-service-at-the-village-church-2026-12-24-d71d0b",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
  },
  {
   "title": "Free Christmas Day Meal at St. John's",
@@ -1128,6 +1351,50 @@
   "lockedFields": [],
   "createdAt": "2026-12-22T10:39:32.152Z",
   "updatedAt": "2026-12-22T10:39:32.152Z"
+ },
+ {
+  "title": "Magical Lights on Marisa (Saturday)",
+  "town": "gilbertsville",
+  "startTime": "2026-12-26T23:00:00.000Z",
+  "endTime": "2026-12-27T02:30:00.000Z",
+  "allDay": false,
+  "venueName": "Magical Lights on Marisa",
+  "address": "103 Marisa Ln, Gilbertsville, PA 19525",
+  "lat": null,
+  "lng": null,
+  "setting": "outdoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "seasonal"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "A home light show on a residential street. It restarts every half hour from 6 PM, so there's no need to arrive right at the start. Please be considerate of the neighbors.",
+  "sourceUrl": "https://www.facebook.com/events/1161172872940897/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "5add82ca-6d6b-4c9e-a394-0f38e272840c",
+  "slug": "magical-lights-on-marisa-saturday-2026-12-26-d747e7",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
  },
  {
   "title": "Comedian Kevin Farley",
@@ -1311,6 +1578,138 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Super Sunday Cash Bingo",
+  "town": "pottstown",
+  "startTime": "2026-12-27T22:30:00.000Z",
+  "endTime": null,
+  "allDay": false,
+  "venueName": "State Street Entertainment Hall",
+  "address": "799 State St Unit 50, Pottstown, PA 19464",
+  "lat": 40.2621675,
+  "lng": -75.6511153,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "shows"
+  ],
+  "timeWindows": [
+   "late-afternoon"
+  ],
+  "description": "Cash bingo that raises money for transplant patients. The card price isn't posted, so check with Transplant Alliance Bingo.",
+  "sourceUrl": "https://www.facebook.com/events/1008274909014679/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "166e44a5-ca73-4a4f-9f5c-2735feac4879",
+  "slug": "super-sunday-cash-bingo-2026-12-27-1f5e9f",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
+  "title": "Magical Lights on Marisa (Sunday)",
+  "town": "gilbertsville",
+  "startTime": "2026-12-27T23:00:00.000Z",
+  "endTime": "2026-12-28T02:30:00.000Z",
+  "allDay": false,
+  "venueName": "Magical Lights on Marisa",
+  "address": "103 Marisa Ln, Gilbertsville, PA 19525",
+  "lat": null,
+  "lng": null,
+  "setting": "outdoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "seasonal"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "A home light show on a residential street. It restarts every half hour from 6 PM, so there's no need to arrive right at the start. Please be considerate of the neighbors.",
+  "sourceUrl": "https://www.facebook.com/events/1769854571437423/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "14684def-b567-4d21-be7d-420e71bd7f2c",
+  "slug": "magical-lights-on-marisa-sunday-2026-12-27-ae7116",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
+  "title": "Monday Trivia at J.J. Ratigan Brewing",
+  "town": "pottstown",
+  "startTime": "2026-12-29T00:00:00.000Z",
+  "endTime": "2026-12-29T02:00:00.000Z",
+  "allDay": false,
+  "venueName": "J.J. Ratigan Brewing Company",
+  "address": "227 E High St, Pottstown, PA 19464",
+  "lat": 40.2457213,
+  "lng": -75.6493877,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Weekly trivia at the brewery on High Street. Facebook gives the end time as both 9 and 10 PM.",
+  "sourceUrl": "https://www.facebook.com/events/1845243182847048/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "6131402c-7613-4350-849e-bc91313f23cb",
+  "slug": "monday-trivia-at-j-j-ratigan-brewing-2026-12-28-22fa20",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
   "title": "All Ages Line Dancing with Boot Scootin Becky",
   "town": "pottstown",
   "startTime": "2026-12-29T23:30:00.000Z",
@@ -1448,6 +1847,50 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Wacky Wednesday Cash Bingo",
+  "town": "pottstown",
+  "startTime": "2026-12-30T23:30:00.000Z",
+  "endTime": null,
+  "allDay": false,
+  "venueName": "State Street Entertainment Hall",
+  "address": "799 State St Unit 50, Pottstown, PA 19464",
+  "lat": 40.2621675,
+  "lng": -75.6511153,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "shows"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Midweek cash bingo that raises money for transplant patients. The card price isn't posted, so check with Transplant Alliance Bingo.",
+  "sourceUrl": "https://www.facebook.com/events/2105804083403377/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "32087c09-5519-41d3-b009-6f908942d962",
+  "slug": "wacky-wednesday-cash-bingo-2026-12-30-bf1032",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
   "title": "A Night with Spirit",
   "town": "pottstown",
   "startTime": "2026-12-31T00:00:00.000Z",
@@ -1561,12 +2004,12 @@
   "timeWindows": [
    "evening"
   ],
-  "description": "Working comics test new material in a low-key show. The ticket page mentions both December 28 and December 30, so check the date before you go.",
+  "description": "Working comics test new material in a low-key show. Doors open at 7:30 PM.",
   "sourceUrl": "https://souljoels.com/shop/tickets/midweeklaughsdecember30th/",
   "imageUrl": null,
   "imageCredit": null,
   "ticketStatus": "available",
-  "status": "check_source",
+  "status": "confirmed",
   "sellOutRisk": false,
   "registrationDeadline": null,
   "isStanding": false,
@@ -1817,6 +2260,95 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Pottstown Polar Bear Swim",
+  "town": "pottstown",
+  "startTime": "2027-01-01T14:30:00.000Z",
+  "endTime": null,
+  "allDay": false,
+  "venueName": "Riverfront Park",
+  "address": "140 College Dr, Pottstown, PA 19464",
+  "lat": 40.2438,
+  "lng": -75.6532,
+  "setting": "outdoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "seasonal",
+   "parks"
+  ],
+  "timeWindows": [
+   "morning"
+  ],
+  "description": "Jump in the Schuylkill on New Year's morning, or just come to watch. Sign-in is at 9:30 AM, the plunge is at 10:30, and there's a bonfire to warm up by. Weather has postponed it before, so check that morning.",
+  "sourceUrl": "https://www.facebook.com/events/3683008848533280/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "b054ce9f-c5fe-4d97-aa47-1a6d9cf4da46",
+  "slug": "pottstown-polar-bear-swim-2027-01-01-75614e",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
+  "title": "$1,000 Cash Bingo at Norco Fire Company",
+  "town": "pottstown",
+  "startTime": "2027-01-03T22:00:00.000Z",
+  "endTime": null,
+  "allDay": false,
+  "venueName": "Norco Fire Company",
+  "address": "144 W Schuylkill Rd, Pottstown, PA 19465",
+  "lat": 40.23268,
+  "lng": -75.6566,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "fire-company"
+  ],
+  "timeWindows": [
+   "late-afternoon"
+  ],
+  "description": "Bingo at the fire hall with a $1,000 jackpot. Doors open at 3:30 PM and games start at 5. Pennsylvania sets a minimum age of 18 for cash bingo. The card price isn't posted.",
+  "sourceUrl": "https://www.facebook.com/events/4614329055501174/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "20308b78-9303-4492-bd37-0093adc45bb5",
+  "slug": "1-000-cash-bingo-at-norco-fire-company-2027-01-03-7d734b",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
   "title": "Monday Morning Book Club",
   "town": "boyertown",
   "startTime": "2027-01-04T15:15:00.000Z",
@@ -1859,6 +2391,50 @@
   "lockedFields": [],
   "createdAt": "2026-12-22T10:39:32.152Z",
   "updatedAt": "2026-12-22T10:39:32.152Z"
+ },
+ {
+  "title": "Monday Trivia at J.J. Ratigan Brewing",
+  "town": "pottstown",
+  "startTime": "2027-01-05T00:00:00.000Z",
+  "endTime": "2027-01-05T02:00:00.000Z",
+  "allDay": false,
+  "venueName": "J.J. Ratigan Brewing Company",
+  "address": "227 E High St, Pottstown, PA 19464",
+  "lat": 40.2457213,
+  "lng": -75.6493877,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Weekly trivia at the brewery on High Street. Facebook gives the end time as both 9 and 10 PM.",
+  "sourceUrl": "https://www.facebook.com/events/1845243182847048/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "6aed96d0-ac6c-4a42-b955-7ca6a0716009",
+  "slug": "monday-trivia-at-j-j-ratigan-brewing-2027-01-04-e89c51",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
  },
  {
   "title": "All Ages Line Dancing with Boot Scootin Becky",
@@ -2088,6 +2664,50 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Stand-Up Comedy Class",
+  "town": "pottstown",
+  "startTime": "2027-01-07T00:00:00.000Z",
+  "endTime": null,
+  "allDay": false,
+  "venueName": "SoulJoel's at SunnyBrook",
+  "address": "50 Sunnybrook Rd, Pottstown, PA 19464",
+  "lat": 40.24617,
+  "lng": -75.61055,
+  "setting": "indoor",
+  "costLabel": "Ticketed. See the event page for the price",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "shows"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "A stand-up comedy workshop at SoulJoel's. See the ticket page for the price and the full schedule.",
+  "sourceUrl": "https://www.facebook.com/events/1809490873685153/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "available",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "bb93cbc3-5515-4e65-af53-720017ce3287",
+  "slug": "stand-up-comedy-class-2027-01-06-1765a6",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
   "title": "Tunes for Tots",
   "town": "boyertown",
   "startTime": "2027-01-07T15:30:00.000Z",
@@ -2265,6 +2885,141 @@
   "lockedFields": [],
   "createdAt": "2026-12-22T10:39:32.152Z",
   "updatedAt": "2026-12-22T10:39:32.152Z"
+ },
+ {
+  "title": "ABBA by Candlelight",
+  "town": "pottstown",
+  "startTime": "2027-01-08T23:00:00.000Z",
+  "endTime": "2027-01-09T02:00:00.000Z",
+  "allDay": false,
+  "venueName": "Trinity Reformed UCC",
+  "address": "60 N Hanover St, Pottstown, PA 19464",
+  "lat": 40.2470462,
+  "lng": -75.6500303,
+  "setting": "indoor",
+  "costLabel": "Ticketed. See the event page for the price",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "live-music",
+   "shows"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "An ABBA tribute concert by candlelight in a Pottstown church. Buy tickets ahead from Lumos Experiences.",
+  "sourceUrl": "https://www.facebook.com/events/989191854235271/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "advance_required",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "c11165bb-90be-49a7-9d31-8fe583404d1a",
+  "slug": "abba-by-candlelight-2027-01-08-138bff",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
+  "title": "Free Live Music at Gatsby's Pub: Josh Slocomb",
+  "town": "pottstown",
+  "startTime": "2027-01-08T23:00:00.000Z",
+  "endTime": "2027-01-09T02:00:00.000Z",
+  "allDay": false,
+  "venueName": "SunnyBrook Ballroom",
+  "address": "50 Sunnybrook Rd, Pottstown, PA 19464",
+  "lat": 40.24617,
+  "lng": -75.61055,
+  "setting": "indoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "live-music",
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Josh Slocomb plays the pub inside SunnyBrook. No ticket needed.",
+  "sourceUrl": "https://www.facebook.com/events/4743633585957356/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "e595c461-a0d1-4bdd-8d31-beac0fa66da5",
+  "slug": "free-live-music-at-gatsbys-pub-josh-slocomb-2027-01-08-0656d3",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
+  "title": "David Cunningham at The Alley Bar & Garden",
+  "town": "pottstown",
+  "startTime": "2027-01-08T23:30:00.000Z",
+  "endTime": "2027-01-09T02:30:00.000Z",
+  "allDay": false,
+  "venueName": "The Alley Bar & Garden",
+  "address": "228 E High St, Pottstown, PA 19464",
+  "lat": 40.2454527,
+  "lng": -75.6493629,
+  "setting": "indoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "live-music",
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "An acoustic set at a downtown bar on High Street. No cover.",
+  "sourceUrl": "https://www.facebook.com/events/1840576470302975/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "cf035194-ae51-4276-bd71-9c9188ccd645",
+  "slug": "david-cunningham-at-the-alley-bar-and-garden-2027-01-08-f9cdfa",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
  },
  {
   "title": "Tier One Tales with Rob O'Neill",
@@ -2534,6 +3289,97 @@
   "lockedFields": [],
   "createdAt": "2026-12-22T11:06:44.123Z",
   "updatedAt": "2026-12-22T11:06:44.123Z"
+ },
+ {
+  "title": "Cousins Maine Lobster Truck at Sunset Hill Brewing",
+  "town": "gilbertsville",
+  "startTime": "2027-01-10T17:00:00.000Z",
+  "endTime": "2027-01-10T23:00:00.000Z",
+  "allDay": false,
+  "venueName": "Sunset Hill Brewing Company",
+  "address": "2782 Leidy Rd, Gilbertsville, PA 19525",
+  "lat": 40.2920967,
+  "lng": -75.585158,
+  "setting": "indoor",
+  "costLabel": "Pay for what you order",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "food-adult"
+  ],
+  "timeWindows": [
+   "morning",
+   "early-afternoon",
+   "late-afternoon",
+   "flexible"
+  ],
+  "description": "The lobster roll truck parks at the brewery for the afternoon. Order from the truck and grab a beer inside.",
+  "sourceUrl": "https://www.facebook.com/events/1634542444559082/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "44be6ff0-7e1e-43c9-ac59-c5e2eeca4572",
+  "slug": "cousins-maine-lobster-truck-at-sunset-hill-brewing-2027-01-10-0b1c3d",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
+  "title": "Monday Trivia at J.J. Ratigan Brewing",
+  "town": "pottstown",
+  "startTime": "2027-01-12T00:00:00.000Z",
+  "endTime": "2027-01-12T02:00:00.000Z",
+  "allDay": false,
+  "venueName": "J.J. Ratigan Brewing Company",
+  "address": "227 E High St, Pottstown, PA 19464",
+  "lat": 40.2457213,
+  "lng": -75.6493877,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Weekly trivia at the brewery on High Street. Facebook gives the end time as both 9 and 10 PM.",
+  "sourceUrl": "https://www.facebook.com/events/1845243182847048/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "5f2bb585-103b-4de0-a49c-6b5767d16474",
+  "slug": "monday-trivia-at-j-j-ratigan-brewing-2027-01-11-1564e4",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
  },
  {
   "title": "Craft Club",
@@ -3123,6 +3969,51 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Free Live Music at Gatsby's Pub: Chris Lebresco",
+  "town": "pottstown",
+  "startTime": "2027-01-15T23:00:00.000Z",
+  "endTime": "2027-01-16T02:00:00.000Z",
+  "allDay": false,
+  "venueName": "SunnyBrook Ballroom",
+  "address": "50 Sunnybrook Rd, Pottstown, PA 19464",
+  "lat": 40.24617,
+  "lng": -75.61055,
+  "setting": "indoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "live-music",
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Chris Lebresco plays the pub inside SunnyBrook. No ticket needed.",
+  "sourceUrl": "https://www.facebook.com/events/1228137333108602/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "f5d22f02-8cfd-4043-a757-332334c83122",
+  "slug": "free-live-music-at-gatsbys-pub-chris-lebresco-2027-01-15-58e968",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
   "title": "Friday Night Line Dancing",
   "town": "pottstown",
   "startTime": "2027-01-15T23:00:00.000Z",
@@ -3215,6 +4106,51 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Winter Seed Sowing Workshop with New Hanover Parks",
+  "town": "gilbertsville",
+  "startTime": "2027-01-16T15:00:00.000Z",
+  "endTime": null,
+  "allDay": false,
+  "venueName": "New Hanover Township Parks & Rec",
+  "address": "2943 N Charlotte St, Gilbertsville, PA 19525",
+  "lat": 40.301741,
+  "lng": -75.5829934,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "crafts",
+   "parks"
+  ],
+  "timeWindows": [
+   "morning"
+  ],
+  "description": "A short talk on starting seeds outdoors in winter, then you plant some yourself. Cost and sign-up details aren't posted, so check with New Hanover Township Parks & Rec.",
+  "sourceUrl": "https://www.facebook.com/events/1836014584334024/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "available",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "e3b8cdb5-ddcc-4209-bfe3-74175f8c3061",
+  "slug": "winter-seed-sowing-workshop-with-new-hanover-parks-2027-01-16-f8ac07",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
   "title": "Health and Wellness Expo",
   "town": "pottstown",
   "startTime": "2027-01-16T16:00:00.000Z",
@@ -3287,11 +4223,11 @@
    "late-afternoon"
   ],
   "description": "The Historical Society's yearly benefit dinner, held among the old cars at the vehicle museum. Tickets come from the Historical Society.",
-  "sourceUrl": "https://www.pottstownfoundation.org/2026/20-things-to-do-in-pottstown-and-boyertown-this-winter/",
+  "sourceUrl": "https://www.facebook.com/events/29171264072522803/",
   "imageUrl": null,
   "imageCredit": null,
   "ticketStatus": "advance_required",
-  "status": "check_source",
+  "status": "confirmed",
   "sellOutRisk": false,
   "registrationDeadline": null,
   "isStanding": false,
@@ -3306,6 +4242,53 @@
   "lockedFields": [],
   "createdAt": "2026-12-22T10:39:32.152Z",
   "updatedAt": "2026-12-22T10:39:32.152Z"
+ },
+ {
+  "title": "Mardi Gras Beef & Beverage at Norco Fire Company",
+  "town": "pottstown",
+  "startTime": "2027-01-16T22:00:00.000Z",
+  "endTime": "2027-01-17T04:00:00.000Z",
+  "allDay": false,
+  "venueName": "Norco Fire Company",
+  "address": "144 W Schuylkill Rd, Pottstown, PA 19465",
+  "lat": 40.23268,
+  "lng": -75.6566,
+  "setting": "indoor",
+  "costLabel": "$30 in advance online",
+  "isFree": false,
+  "priceMin": 30,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "fire-company",
+   "food-adult"
+  ],
+  "timeWindows": [
+   "late-afternoon",
+   "evening",
+   "flexible"
+  ],
+  "description": "Food, drinks and a Mardi Gras theme to raise money for the fire company. For ages 21 and up. Buy tickets online ahead of time.",
+  "sourceUrl": "https://www.facebook.com/events/1442451361366761/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "advance_required",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "201b2e9b-b885-4664-9367-66e316ee4b07",
+  "slug": "mardi-gras-beef-and-beverage-at-norco-fire-company-2027-01-16-e2ebb8",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
  },
  {
   "title": "Cinderella Ball Inclusive Dance",
@@ -3354,6 +4337,51 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Free Live Music at Gatsby's Pub: Sunset Skyz",
+  "town": "pottstown",
+  "startTime": "2027-01-16T23:00:00.000Z",
+  "endTime": "2027-01-17T02:00:00.000Z",
+  "allDay": false,
+  "venueName": "SunnyBrook Ballroom",
+  "address": "50 Sunnybrook Rd, Pottstown, PA 19464",
+  "lat": 40.24617,
+  "lng": -75.61055,
+  "setting": "indoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "live-music",
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Sunset Skyz plays the pub inside SunnyBrook. No ticket needed.",
+  "sourceUrl": "https://www.facebook.com/events/1710392247463251/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "confirmed",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "4169d434-0c8d-487b-9413-a847662ceff4",
+  "slug": "free-live-music-at-gatsbys-pub-sunset-skyz-2027-01-16-e58e0b",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
+ },
+ {
   "title": "Tommy Conwell at Union Jack's",
   "town": "boyertown",
   "startTime": "2027-01-17T00:00:00.000Z",
@@ -3397,6 +4425,50 @@
   "lockedFields": [],
   "createdAt": "2026-12-22T11:06:44.123Z",
   "updatedAt": "2026-12-22T11:06:44.123Z"
+ },
+ {
+  "title": "Monday Trivia at J.J. Ratigan Brewing",
+  "town": "pottstown",
+  "startTime": "2027-01-19T00:00:00.000Z",
+  "endTime": "2027-01-19T02:00:00.000Z",
+  "allDay": false,
+  "venueName": "J.J. Ratigan Brewing Company",
+  "address": "227 E High St, Pottstown, PA 19464",
+  "lat": 40.2457213,
+  "lng": -75.6493877,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Weekly trivia at the brewery on High Street. Facebook gives the end time as both 9 and 10 PM.",
+  "sourceUrl": "https://www.facebook.com/events/1845243182847048/",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T14:50:58.438Z",
+  "id": "9d965f1b-8baf-4ee2-beeb-b4bc00de3c1f",
+  "slug": "monday-trivia-at-j-j-ratigan-brewing-2027-01-18-a1b681",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T14:50:58.438Z",
+  "updatedAt": "2026-12-22T14:50:58.438Z"
  },
  {
   "title": "Literary Lounge Book Club",
