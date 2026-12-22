@@ -8,7 +8,7 @@ export const isIndoorDay = (d: DayWeather) => d.rain >= 50 || d.hi <= 38 || ["ra
 /** One forecast point (Gilbertsville, midway). The three towns share a forecast in practice. */
 export async function forecast(): Promise<DayWeather[]> {
   const url = "https://api.open-meteo.com/v1/forecast?latitude=40.32&longitude=-75.61&daily=weather_code,temperature_2m_max,temperature_2m_min,precipitation_probability_max&temperature_unit=fahrenheit&timezone=America%2FNew_York&forecast_days=14";
-  const res = await fetch(url, { next: { revalidate: 10800 }, signal: AbortSignal.timeout(6000) });
+  const res = await fetch(url, { signal: AbortSignal.timeout(8000) });
   if (!res.ok) throw new Error(`Open-Meteo answered ${res.status}`);
   const { daily: d } = (await res.json()) as { daily: { time: string[]; weather_code: number[]; temperature_2m_max: number[]; temperature_2m_min: number[]; precipitation_probability_max: (number | null)[] } };
   return d.time.map((day, i) => ({ day, hi: Math.round(d.temperature_2m_max[i]), lo: Math.round(d.temperature_2m_min[i]), rain: d.precipitation_probability_max[i] ?? 0, code: d.weather_code[i], ...describe(d.weather_code[i]) }));

@@ -1,8 +1,6 @@
 import type { NextConfig } from "next";
+import { BASE_PATH } from "./src/lib/site";
 
-const config: NextConfig = {
-  headers: async () => [{ source: "/(.*)", headers: [
-    { key: "X-Content-Type-Options", value: "nosniff" }, { key: "X-Frame-Options", value: "DENY" }, { key: "Referrer-Policy", value: "strict-origin-when-cross-origin" },
-  ] }],
-};
+// Plain files for GitHub Pages. Folder-style URLs work there without any server rules.
+const config: NextConfig = { output: "export", trailingSlash: true, basePath: BASE_PATH, images: { unoptimized: true } };
 export default config;

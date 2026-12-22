@@ -5,21 +5,17 @@
   "scripts": {
     "dev": "next dev",
     "build": "next build",
-    "start": "next start",
-    "vercel-build": "tsx scripts/migrate.ts && tsx scripts/seed.ts --if-empty && next build",
     "lint": "eslint",
     "typecheck": "tsc --noEmit",
     "test": "vitest run",
-    "db:generate": "drizzle-kit generate",
-    "db:migrate": "tsx scripts/migrate.ts",
-    "db:seed": "tsx scripts/seed.ts"
+    "events": "tsx scripts/add-events.ts",
+    "photo": "tsx scripts/add-photo.ts",
+    "publish-site": "scripts/publish.sh"
   },
   "dependencies": {
-    "drizzle-orm": "^0.45.4",
     "leaflet": "^1.9.4",
     "lucide-react": "^1.94.0",
     "next": "^16.5.3",
-    "postgres": "^4.3.0",
     "react": "^19.3.1",
     "react-dom": "^19.3.1",
     "sharp": "^0.35.6",
@@ -31,8 +27,6 @@
     "@types/node": "^22.20.8",
     "@types/react": "^19.3.4",
     "@types/react-dom": "^19.3.0",
-    "dotenv": "^18.0.10",
-    "drizzle-kit": "^0.31.11",
     "eslint": "^9.39.5",
     "eslint-config-next": "^16.5.3",
     "tailwindcss": "^4.3.5",

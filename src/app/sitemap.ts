@@ -1,10 +1,9 @@
 import type { MetadataRoute } from "next";
-import { connection } from "next/server";
+import { listPublished } from "@/lib/data";
 import { LANDING } from "@/lib/landing";
-import { listPublished } from "@/lib/repo";
 import { siteUrl } from "@/lib/site";
-export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
-  await connection();
+export const dynamic = "force-static";
+export default function sitemap(): MetadataRoute.Sitemap {
   const s = siteUrl();
-  return [{ url: s, changeFrequency: "daily" }, ...Object.keys(LANDING).map((k) => ({ url: `${s}/${k}`, changeFrequency: "daily" as const })), ...(await listPublished()).map((e) => ({ url: `${s}/events/${e.slug}` }))];
+  return [{ url: `${s}/`, changeFrequency: "daily" }, ...Object.keys(LANDING).map((k) => ({ url: `${s}/${k}/`, changeFrequency: "daily" as const })), ...listPublished().map((e) => ({ url: `${s}/events/${e.slug}/` }))];
 }

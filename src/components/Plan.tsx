@@ -1,8 +1,11 @@
 "use client";
-import { useEffect, useState } from "react";
+import { useState } from "react";
 import { CalendarPlus, Car, Share2, X } from "lucide-react";
 import { addDays, dayKey, etMinutes, etToDate, fmtDay, fmtTime } from "@/lib/time";
-import type { Drive, EventView } from "@/lib/types";
+import { buildIcs } from "@/lib/calendar";
+import { leg as legBetween } from "@/lib/drive";
+import { siteUrl } from "@/lib/site";
+import type { EventView } from "@/lib/types";
 import { Dialog } from "./Dialog";
 import { shareOrCopy } from "./EventDetail";
 import { useLocal } from "./store";
@@ -15,7 +18,6 @@ export function PlanSheet({ events, defaultDay, onRemove, onClear, onClose }: { 
   const [pickedDay, setPickedDay] = useState("");
   const day = pickedDay || (anchor?.startTime ? dayKey(anchor.startTime) : defaultDay);
   const [custom, setCustom] = useLocal("plan-times", NONE);
-  const [legs, setLegs] = useState<{ key: string; list: (Drive | null)[] }>({ key: "", list: [] });
   const [note, setNote] = useState("");
   const timed = events.filter((e) => e.startTime && !e.allDay);
   const stops = events.map((e) => {
@@ -25,19 +27,16 @@ export function PlanSheet({ events, defaultDay, onRemove, onClear, onClose }: { 
     const mins = custom[e.id]?.mins ?? Math.min(natural, 180);
     return { e, at, mins, start: etToDate(day, at), end: new Date(+etToDate(day, at) + mins * 60000) };
   }).sort((a, b) => +a.start - +b.start);
-  const key = stops.map((s) => s.e.id).join(",");
-  useEffect(() => {
-    if (!key.includes(",")) return;
-    const c = new AbortController();
-    fetch(`/api/drive-legs?ids=${key}`, { signal: c.signal }).then((r) => r.json()).then((d) => setLegs({ key, list: d.legs ?? [] })).catch(() => {});
-    return () => c.abort();
-  }, [key]);
-  const leg = (i: number) => (legs.key === key ? legs.list[i] : undefined);
+  const leg = (i: number) => (stops[i + 1] ? legBetween(stops[i].e, stops[i + 1].e) : null);
   const edit = (id: string, p: { at?: string; mins?: number }) => setCustom({ ...custom, [id]: { ...custom[id], ...p } });
-  const text = [`Our plan for ${fmtDay(day)}`, ...stops.flatMap((s, i) => [`${fmtTime(s.start)}: ${s.e.title} (${s.e.venueName})`, ...(leg(i) && i < stops.length - 1 ? [`  ${leg(i)!.minutes} min drive`] : [])]), typeof location === "undefined" ? "" : location.origin].join("\n");
-  const ics = `/api/ics?${stops.map((s) => `stop=${encodeURIComponent(`${s.e.id}|${day}T${s.at}|${s.mins}`)}`).join("&")}`;
+  const text = [`Our plan for ${fmtDay(day)}`, ...stops.flatMap((s, i) => [`${fmtTime(s.start)}: ${s.e.title} (${s.e.venueName})`, ...(leg(i) && i < stops.length - 1 ? [`  ${leg(i)!.minutes} min drive`] : [])]), siteUrl()].join("\n");
+  const download = () => {
+    const url = URL.createObjectURL(new Blob([buildIcs(stops.map((s) => ({ event: s.e, start: s.start, end: s.end })), siteUrl())], { type: "text/calendar" }));
+    Object.assign(document.createElement("a"), { href: url, download: "my-day.ics" }).click();
+    setTimeout(() => URL.revokeObjectURL(url), 10_000);
+  };
   return (
-    <Dialog title="Plan my day" onClose={onClose} side footer={<><button className="btn flex-1" onClick={() => shareOrCopy(text, setNote)}><Share2 className="size-4" aria-hidden />{note || "Share as text"}</button><a className="btn btn-main flex-1" href={ics}><CalendarPlus className="size-4" aria-hidden />Add to calendar</a></>}>
+    <Dialog title="Plan my day" onClose={onClose} side footer={<><button className="btn flex-1" onClick={() => shareOrCopy(text, setNote)}><Share2 className="size-4" aria-hidden />{note || "Share as text"}</button><button className="btn btn-main flex-1" onClick={download}><CalendarPlus className="size-4" aria-hidden />Add to calendar</button></>}>
       <div className="p-5">
         <label className="mb-4 flex items-center gap-3 text-sm font-medium">Day<input type="date" className="field" value={day} min={dayKey(new Date())} max={addDays(day, 90)} onChange={(e) => setPickedDay(e.target.value)} /></label>
         <ol>

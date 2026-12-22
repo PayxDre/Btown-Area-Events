@@ -1,11 +1,9 @@
-import { randomBytes } from "node:crypto";
-import { and, eq, gte, lt, sql } from "drizzle-orm";
+import { randomBytes, randomUUID } from "node:crypto";
 import { z } from "zod";
 import { AGE_GROUPS, CATEGORIES, SETTINGS, STATUSES, TICKET_STATUSES, TIME_WINDOWS, TOWN_IDS, ids } from "./constants";
-import { db, events, venues, type EventRow, type NewEvent, type VenueRow } from "./db";
 import { isDuplicate, sameVenue, slugify } from "./dedupe";
 import { checkLocation } from "./geo";
-import { isHostedImage } from "./storage";
+import type { EventView } from "./types";
 import { addDays, dayKey, deriveWindows, etToDate, parseTime } from "./time";
 
 const httpUrl = z.string().max(1000).refine((u) => { try { return ["http:", "https:"].includes(new URL(u).protocol); } catch { return false; } }, "must be an http(s) URL");
@@ -24,7 +22,7 @@ export const eventInput = z.object({
   cost_label: z.string().trim().min(1).max(160), is_free: z.boolean(), price_min: z.number().min(0).nullish(),
   age_groups: list(ids(AGE_GROUPS)).refine((a) => a.length > 0, "at least one"), categories: list(ids(CATEGORIES)).refine((a) => a.length > 0, "at least one"),
   time_windows: list(ids(TIME_WINDOWS)).default([]),
-  description: z.string().trim().min(10).max(1200), source_url: notYelp.nullish(), image_url: httpUrl.nullish(), image_credit: z.string().max(160).nullish(),
+  description: z.string().trim().min(10).max(1200), source_url: notYelp.nullish(), image_url: z.string().max(1000).nullish(), image_credit: z.string().max(160).nullish(),
   ticket_status: z.preprocess((v) => (typeof v === "string" ? v.trim().toLowerCase().replace(/-/g, "_") : v), z.enum(ids(TICKET_STATUSES))),
   status: z.preprocess(lower, z.enum(ids(STATUSES))).default("confirmed"),
   sell_out_risk: z.boolean().default(false), registration_deadline: time.nullish(),
@@ -32,14 +30,20 @@ export const eventInput = z.object({
   closed_dates: z.array(z.string().regex(/^\d{4}-\d{2}-\d{2}$/)).max(60).default([]), hours_note: z.string().max(200).nullish(),
 });
 export type EventInput = z.output<typeof eventInput>;
-export type Origin = "agent" | "submission" | "seed" | "admin";
+export interface VenueRow { slug: string; name: string; aliases: string[]; town: string; address: string; lat: number | null; lng: number | null; website: string | null }
+export type PublishState = "published" | "pending" | "rejected";
+/** One entry in data/events.json. `lockedFields` were set by the owner and are never overwritten. */
+export interface StoredEvent extends EventView { publishState: PublishState; lockedFields: string[]; createdAt: string; updatedAt: string }
+export type NewEvent = Omit<EventView, "id" | "slug" | "editorsPick">;
+/** Only photos saved in this site are shown; hotlinked Facebook images expire. */
+export const isHostedImage = (u: string) => /^\/photos\/[a-z0-9-]+\.webp$/.test(u);
 export interface IngestResult { index: number; title: string; action: "created" | "updated" | "rejected"; id?: string; slug?: string; publish_state?: string; errors?: string[]; warnings?: string[] }
 
 const firstPrice = (s: string) => { const m = /\$\s*(\d+(?:\.\d{1,2})?)/.exec(s); return m ? Number(m[1]) : null; };
 const findVenue = (list: VenueRow[], name: string) => list.find((v) => [v.name, ...v.aliases].some((n) => sameVenue(n, name)));
 
 /** Rules that need more than one field. Returns the row to store, or the reasons it is refused. */
-export function prepare(e: EventInput, known: VenueRow[], now: Date): { row?: Omit<NewEvent, "slug">; errors: string[]; warnings: string[] } {
+export function prepare(e: EventInput, known: VenueRow[], now: Date): { row?: NewEvent; errors: string[]; warnings: string[] } {
   const errors: string[] = [], warnings: string[] = [];
   const venue = findVenue(known, e.venue_name);
   const lat = e.lat ?? venue?.lat ?? null, lng = e.lng ?? venue?.lng ?? null;
@@ -61,69 +65,55 @@ export function prepare(e: EventInput, known: VenueRow[], now: Date): { row?: Om
     if (!e.end_time && !e.all_day) warnings.push("no end_time");
   }
   let image = e.image_url ?? null;
-  if (image && !isHostedImage(image)) { image = null; warnings.push("image_url dropped: upload the photo with /api/ingest/upload-image and send the URL it returns"); }
+  if (image && !isHostedImage(image)) { image = null; warnings.push("image_url dropped: save the photo with scripts/add-photo.ts and send the path it prints"); }
   if (!e.source_url) warnings.push("no source_url");
   if (e.is_free && (e.price_min ?? firstPrice(e.cost_label) ?? 0) > 0 && !/free/i.test(e.cost_label)) errors.push("is_free is true but cost_label shows a price");
   if (errors.length) return { errors, warnings };
   return {
     errors, warnings,
     row: {
-      title: e.title, town: e.town, startTime: start, endTime: end, allDay: e.all_day, venueName: e.venue_name, address: e.address, lat, lng,
+      title: e.title, town: e.town, startTime: start?.toISOString() ?? null, endTime: end?.toISOString() ?? null, allDay: e.all_day, venueName: e.venue_name, address: e.address, lat, lng,
       setting: e.indoor_outdoor, costLabel: e.cost_label, isFree: e.is_free, priceMin: e.is_free ? 0 : e.price_min ?? firstPrice(e.cost_label),
       ageGroups: e.age_groups, categories: e.categories,
       timeWindows: e.time_windows.length ? e.time_windows : start ? deriveWindows(start, end, e.all_day) : ["flexible"],
       description: e.description, sourceUrl: e.source_url ?? null, imageUrl: image, imageCredit: e.image_credit ?? null,
-      ticketStatus: e.ticket_status, status: e.status, sellOutRisk: e.sell_out_risk, registrationDeadline: e.registration_deadline ?? null,
-      isStanding: e.is_standing, openDays: e.open_days, closedDates: e.closed_dates, hoursNote: e.hours_note ?? null, verifiedAt: now,
+      ticketStatus: e.ticket_status, status: e.status, sellOutRisk: e.sell_out_risk, registrationDeadline: e.registration_deadline?.toISOString() ?? null,
+      isStanding: e.is_standing, openDays: e.open_days, closedDates: e.closed_dates, hoursNote: e.hours_note ?? null, verifiedAt: now.toISOString(),
     },
   };
 }
-const makeSlug = (r: { title: string; startTime?: Date | null }) => `${slugify(r.title)}${r.startTime ? `-${dayKey(r.startTime)}` : ""}-${randomBytes(3).toString("hex")}`;
+const makeSlug = (r: NewEvent) => `${slugify(r.title)}${r.startTime ? `-${dayKey(r.startTime)}` : ""}-${randomBytes(3).toString("hex")}`;
+const probe = (e: NewEvent) => ({ title: e.title, venueName: e.venueName, startTime: e.startTime ? new Date(e.startTime) : null, isStanding: e.isStanding });
 
-export async function ingest(items: unknown[], opts: { publish: boolean; origin: Origin; submitter?: { name: string; email: string }; now?: Date }): Promise<IngestResult[]> {
-  const now = opts.now ?? new Date();
-  const known = await db().select().from(venues);
-  const results: IngestResult[] = [];
-  for (const [index, raw] of items.entries()) {
-    const title = typeof (raw as { title?: unknown })?.title === "string" ? (raw as { title: string }).title.slice(0, 160) : "(untitled)";
+/** Checks each item, then adds it or updates the matching listing. Changes `store` in place. */
+export function applyEvents(store: StoredEvent[], known: VenueRow[], items: unknown[], opts: { publish: boolean; now: Date }): IngestResult[] {
+  const at = opts.now.toISOString();
+  return items.map((raw, index): IngestResult => {
+    const t = (raw as { title?: unknown } | null)?.title;
+    const title = typeof t === "string" ? t.slice(0, 160) : "(untitled)";
     const parsed = eventInput.safeParse(raw);
-    if (!parsed.success) { results.push({ index, title, action: "rejected", errors: parsed.error.issues.map((i) => `${i.path.join(".") || "event"}: ${i.message}`) }); continue; }
-    const { row, errors, warnings } = prepare(parsed.data, known, now);
-    if (!row) { results.push({ index, title, action: "rejected", errors, warnings }); continue; }
-    results.push({ index, title, warnings, ...(await upsert(row, opts, now)) });
-  }
-  return results;
-}
-
-async function upsert(row: Omit<NewEvent, "slug">, opts: { publish: boolean; origin: Origin; submitter?: { name: string; email: string } }, now: Date): Promise<Pick<IngestResult, "action" | "id" | "slug" | "publish_state" | "warnings">> {
-  return db().transaction(async (tx) => {
-    // One writer at a time, so two overlapping runs cannot both insert the same event.
-    await tx.execute(sql`select pg_advisory_xact_lock(719512)`);
-    const day = row.startTime ? dayKey(row.startTime) : null;
-    const candidates = await tx.select().from(events).where(day
-      ? and(eq(events.isStanding, false), gte(events.startTime, etToDate(day)), lt(events.startTime, etToDate(addDays(day, 1))))
-      : eq(events.isStanding, true));
-    const probe = { title: row.title, venueName: row.venueName, startTime: row.startTime ?? null, isStanding: !!row.isStanding };
-    const hit = candidates.find((c) => isDuplicate(c, probe));
+    if (!parsed.success) return { index, title, action: "rejected", errors: parsed.error.issues.map((i) => `${i.path.join(".") || "event"}: ${i.message}`) };
+    const { row, errors, warnings } = prepare(parsed.data, known, opts.now);
+    if (!row) return { index, title, action: "rejected", errors, warnings };
+    const day = row.startTime && dayKey(row.startTime);
+    const hit = store.find((e) => (e.startTime && dayKey(e.startTime)) === day && isDuplicate(probe(e), probe(row)));
     if (!hit) {
-      const [made] = await tx.insert(events).values({ ...row, slug: makeSlug(row), origin: opts.origin, publishState: opts.publish ? "published" : "pending",
-        submitterName: opts.submitter?.name ?? null, submitterEmail: opts.submitter?.email ?? null }).returning();
-      return { action: "created" as const, id: made.id, slug: made.slug, publish_state: made.publishState };
+      const made: StoredEvent = { ...row, id: randomUUID(), slug: makeSlug(row), editorsPick: false, publishState: opts.publish ? "published" : "pending", lockedFields: [], createdAt: at, updatedAt: at };
+      store.push(made);
+      return { index, title, action: "created", id: made.id, slug: made.slug, publish_state: made.publishState, warnings };
     }
-    // The public form must never change something that is already listed.
-    if (opts.origin === "submission") return { action: "updated" as const, id: hit.id, slug: hit.slug, publish_state: hit.publishState };
-    const patch = mergePatch(hit, row);
-    // A human's "rejected" sticks. A pending item goes live only when the caller auto-publishes.
-    const publishState = hit.publishState === "pending" && opts.publish && hit.origin !== "submission" ? "published" : hit.publishState;
-    const changedLive = hit.publishState === "published" && !opts.publish;
-    await tx.update(events).set({ ...patch, publishState, needsReview: hit.needsReview || changedLive, updatedAt: now }).where(eq(events.id, hit.id));
-    return { action: "updated" as const, id: hit.id, slug: hit.slug, publish_state: publishState };
+    // "rejected" sticks, so something the owner took down never comes back by itself.
+    Object.assign(hit, mergePatch(hit, row), { updatedAt: at, publishState: hit.publishState === "pending" && opts.publish ? "published" : hit.publishState });
+    return { index, title, action: "updated", id: hit.id, slug: hit.slug, publish_state: hit.publishState, warnings };
   });
 }
-/** New facts win, except fields a human edited and photos/coordinates the new push simply left out. */
-export function mergePatch(hit: EventRow, row: Omit<NewEvent, "slug">) {
+/** New facts win, except fields the owner locked and photos/coordinates the new item simply left out. */
+export function mergePatch(hit: Pick<StoredEvent, "lockedFields">, row: NewEvent): Partial<NewEvent> {
   const patch: Record<string, unknown> = { ...row };
   for (const k of hit.lockedFields) delete patch[k];
-  for (const k of ["imageUrl", "imageCredit", "lat", "lng", "endTime", "sourceUrl", "registrationDeadline", "hoursNote"] as const) if (patch[k] == null) delete patch[k];
+  for (const k of ["imageUrl", "imageCredit", "lat", "lng", "endTime", "sourceUrl", "registrationDeadline", "hoursNote"]) if (patch[k] == null) delete patch[k];
   return patch as Partial<NewEvent>;
 }
+/** Drops one-time events that ended more than two weeks ago. */
+export const prune = (store: StoredEvent[], now: Date) =>
+  store.filter((e) => e.isStanding || +new Date(e.endTime ?? e.startTime!) > +now - 14 * 86400_000);

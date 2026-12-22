@@ -19,10 +19,15 @@ export function sameVenue(a: string, b: string) {
   return !!x && (x === y || titleSimilarity(a, b) >= 0.7);
 }
 export interface Dupe { title: string; venueName: string; startTime: Date | null; isStanding: boolean }
+/** The venue's own name says nothing about which event it is, unless it is the whole title. */
+function withoutVenue(title: string, a: Dupe, b: Dupe) {
+  const venue = new Set([...tokens(a.venueName), ...tokens(b.venueName)]);
+  return [...tokens(title)].filter((t) => !venue.has(t)).join(" ") || title;
+}
 /** Call with candidates on the same ET day (or standing listings). */
 export function isDuplicate(a: Dupe, b: Dupe) {
   if (a.isStanding !== b.isStanding || !sameVenue(a.venueName, b.venueName)) return false;
-  const sim = titleSimilarity(a.title, b.title);
+  const sim = titleSimilarity(withoutVenue(a.title, a, b), withoutVenue(b.title, a, b));
   if (a.isStanding) return sim >= 0.6;
   if (!a.startTime || !b.startTime) return false;
   const gap = Math.abs(+a.startTime - +b.startTime) / 60_000;

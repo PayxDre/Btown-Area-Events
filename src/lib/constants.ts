@@ -51,6 +51,7 @@ export const COSTS = [
 export const CATEGORIES = [
   { id: "festivals", label: "Festivals & Community Days" },
   { id: "live-music", label: "Live Music" },
+  { id: "shows", label: "Comedy, Shows & Dancing" },
   { id: "crafts", label: "Crafts & Hands-On" },
   { id: "play", label: "Face Painting / Bounce Houses / Play" },
   { id: "trains-rides", label: "Trains & Rides" },

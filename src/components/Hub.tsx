@@ -3,16 +3,16 @@ import dynamic from "next/dynamic";
 import { useCallback, useEffect, useMemo, useState } from "react";
 import { Car, ChevronDown, Cloud, CloudFog, CloudLightning, CloudRain, Heart, List, Map as MapIcon, Route, Search, SlidersHorizontal, Snowflake, Sun, Umbrella } from "lucide-react";
 import { DATE_PRESETS, TOWNS } from "@/lib/constants";
-import { activeCount, comingUp, isOver, needsBooking, openOn, quickPicks, runFilters, toQuery, type Filters } from "@/lib/filters";
+import { activeCount, comingUp, hasFilterParams, parseFilters, isOver, needsBooking, openOn, quickPicks, runFilters, toQuery, type Filters } from "@/lib/filters";
 import { addDays, daysIn, dayKey, dow, fmtDay, fmtDayLong, resolveRange } from "@/lib/time";
 import { driveFor, type DriveMap, type EventView } from "@/lib/types";
-import { isIndoorDay, type DayWeather } from "@/lib/weather";
+import { townTimes, zipTimes } from "@/lib/drive";
+import { forecast, isIndoorDay, type DayWeather } from "@/lib/weather";
 import { Dialog } from "./Dialog";
 import { EventCard } from "./EventCard";
 import { EventDetail } from "./EventDetail";
 import { FilterSheet, OriginPicker, toggle } from "./FilterSheet";
 import { PlanSheet } from "./Plan";
-import { SubscribeForm } from "./SubscribeForm";
 import { readLocal, useLocal, writeLocal } from "./store";
 
 const MapView = dynamic(() => import("./MapView"), { ssr: false, loading: () => <p className="p-6 text-soft">Loading map…</p> });
@@ -21,8 +21,8 @@ const NONE: string[] = [];
 const H2 = ({ children }: { children: React.ReactNode }) => <h2 className="mb-3 text-2xl font-bold">{children}</h2>;
 const GRID = "grid gap-4 sm:grid-cols-2";
 
-interface Props { events: EventView[]; nowIso: string; initial: Filters; base: Filters; restore: boolean; heading: string; intro: string; canSubscribe: boolean }
-export function Hub({ events, nowIso, initial, base, restore, heading, intro, canSubscribe }: Props) {
+interface Props { events: EventView[]; nowIso: string; initial: Filters; base: Filters; restore: boolean; heading: string; intro: string }
+export function Hub({ events, nowIso, initial, base, restore, heading, intro }: Props) {
   const [f, setF] = useState(initial);
   const [now, setNow] = useState(() => new Date(nowIso));
   const [sheet, setSheet] = useState<"filters" | "plan" | null>(null);
@@ -44,21 +44,28 @@ export function Hub({ events, nowIso, initial, base, restore, heading, intro, ca
     return next;
   }), [base]);
 
+  // The page is a file built earlier, so the clock, the URL and saved preferences are read once it opens.
+  /* eslint-disable react-hooks/set-state-in-effect -- none of these exist when the file is built */
   useEffect(() => {
-    if (!restore) return;
-    const prefs = readLocal<Partial<Filters> | null>("prefs", null);
-    // eslint-disable-next-line react-hooks/set-state-in-effect -- saved preferences exist only in the browser, so they can't be part of the server render
+    setNow(new Date());
+    const params = Object.fromEntries(new URLSearchParams(window.location.search));
+    if (hasFilterParams(params)) { setF(parseFilters(params, base)); return; }
+    const prefs = restore ? readLocal<Partial<Filters> | null>("prefs", null) : null;
     if (prefs) set(prefs);
-  }, [restore, set]);
+  }, [restore, set, base]);
+  /* eslint-enable react-hooks/set-state-in-effect */
   useEffect(() => { const t = setInterval(() => setNow(new Date()), 60_000); return () => clearInterval(t); }, []);
-  useEffect(() => { fetch("/api/weather").then((r) => (r.ok ? r.json() : null)).then((d) => setWx(d?.days ?? [])).catch(() => setWx([])); }, []);
+  useEffect(() => { forecast().then(setWx, () => setWx([])); }, []);
+  const near = townTimes(f.origin);
   useEffect(() => {
-    const c = new AbortController();
-    fetch(`/api/drive-times?zip=${f.origin}`, { signal: c.signal }).then(async (r) => { const d = await r.json(); setDrive({ zip: f.origin, times: d.times ?? {}, error: r.ok ? undefined : d.error }); }).catch(() => {});
-    return () => c.abort();
-  }, [f.origin]);
+    if (townTimes(f.origin)) return;
+    let live = true;
+    zipTimes(f.origin, events.flatMap((e) => (e.lat != null && e.lng != null ? [{ lat: e.lat, lng: e.lng }] : [])))
+      .then((times) => { if (live) setDrive({ zip: f.origin, times }); }, (e: Error) => { if (live) setDrive({ zip: f.origin, times: {}, error: e.message }); });
+    return () => { live = false; };
+  }, [f.origin, events]);
 
-  const times = useMemo(() => (drive.zip === f.origin ? drive.times : {}), [drive, f.origin]);
+  const times = useMemo(() => near ?? (drive.zip === f.origin ? drive.times : {}), [near, drive, f.origin]);
   const pool = useMemo(() => (onlySaved ? events.filter((e) => saved.includes(e.id)) : events), [events, onlySaved, saved]);
   const r = useMemo(() => runFilters(pool, f, times, now), [pool, f, times, now]);
   const picks = useMemo(() => quickPicks(r, times), [r, times]);
@@ -146,8 +153,6 @@ export function Hub({ events, nowIso, initial, base, restore, heading, intro, ca
           {r.standing.length > 0 && <section><H2>Always-open picks</H2><p className="-mt-2 mb-3 text-sm text-soft">{r.standingAuto ? "It's a quiet stretch, so here's what's open. " : ""}Holiday hours can differ.</p><div className={`${GRID} ${f.view === "map" ? "" : "lg:grid-cols-3"}`}>{r.standing.map((e) => card(e))}</div></section>}
 
           {ahead.length > 0 && <section><H2>Coming up: book ahead</H2><p className="-mt-2 mb-3 text-sm text-soft">One to four weeks out. Events that need tickets or fill up come first.</p><div className="no-bar -mx-4 grid snap-x auto-cols-[80%] grid-flow-col gap-4 overflow-x-auto px-4 pb-1 sm:mx-0 sm:auto-cols-[18rem] sm:px-0">{ahead.map((e) => <div key={e.id} className="snap-center">{card(e, { compact: true, label: needsBooking(e) ? "Book ahead" : undefined })}</div>)}</div></section>}
-
-          {canSubscribe && <SubscribeForm f={f} />}
         </div>
       </main>
 

@@ -3,9 +3,9 @@ import { buildIcs } from "../src/lib/calendar";
 import { isDuplicate, sameVenue, titleSimilarity } from "../src/lib/dedupe";
 import { DEFAULTS, activeDays, openOn, comingUp, parseFilters, quickPicks, runFilters, toQuery } from "../src/lib/filters";
 import { checkLocation, mapsUrl } from "../src/lib/geo";
-import { eventInput, mergePatch, prepare } from "../src/lib/ingest";
+import { applyEvents, eventInput, mergePatch, prepare, prune, type StoredEvent as Stored } from "../src/lib/ingest";
 import { deriveWindows, etToDate, lastDay, parseTime, resolveRange } from "../src/lib/time";
-import type { EventRow, VenueRow } from "../src/lib/db/schema";
+import type { StoredEvent as EventRow, VenueRow } from "../src/lib/ingest";
 import type { EventView } from "../src/lib/types";
 
 const at = (s: string) => parseTime(s)!;
@@ -63,6 +63,11 @@ describe("dedupe", () => {
     expect(isDuplicate(d("Pancake Breakfast", "Norco Fire Co.", "2027-01-10T08:00"), d("Norco Fire Company Pancake Breakfast 2027", "Norco Fire Company", "2027-01-10T08:00"))).toBe(true);
     expect(titleSimilarity("Bear Drop", "Boyertown Bear Drop")).toBeGreaterThan(0.7);
   });
+  it("does not merge two things that only share the park's name", () => {
+    const s = (title: string, venueName: string) => ({ title, venueName, startTime: null, isStanding: true });
+    expect(isDuplicate(s("Playground at Boyertown Community Park", "Boyertown Community Park"), s("StoryWalk at Boyertown Park", "Boyertown Community Park"))).toBe(false);
+    expect(isDuplicate(s("Memorial Park", "Memorial Park"), s("Memorial Park", "Pottstown Memorial Park"))).toBe(true);
+  });
   it("keeps separate showings and events apart", () => {
     expect(isDuplicate(d("Santa Train", "Colebrookdale Railroad", "2026-12-23T13:00"), d("Santa Train", "Colebrookdale Railroad", "2026-12-23T16:00"))).toBe(false);
     expect(isDuplicate(d("New Year's Eve Matinee at SunnyBrook", "SunnyBrook Ballroom", "2026-12-31T13:00"), d("New Year's Eve with The Uptown Band", "SunnyBrook Ballroom", "2026-12-31T19:00"))).toBe(false);
@@ -85,7 +90,17 @@ describe("ingest rules", () => {
     expect(run({ is_free: true }).errors).not.toEqual([]);
     expect(run({ end_time: "2027-01-10T07:00" }).errors).not.toEqual([]);
   });
-  it("drops hotlinked photos", () => { const r = run({ image_url: "https://scontent.fbcdn.net/x.jpg" }); expect(r.row?.imageUrl).toBeNull(); expect(r.warnings.join()).toMatch(/upload/); });
+  it("drops hotlinked photos", () => { const r = run({ image_url: "https://scontent.fbcdn.net/x.jpg" }); expect(r.row?.imageUrl).toBeNull(); expect(r.warnings.join()).toMatch(/add-photo/); });
+  it("adds once, updates on repeat, and keeps owner decisions", () => {
+    const store: Stored[] = [], go = (p = {}, publish = true) => applyEvents(store, norco, [{ ...good, ...p }], { publish, now: monday })[0];
+    expect(go({}, false)).toMatchObject({ action: "created", publish_state: "pending" });
+    expect(go({ title: "Norco Pancake Breakfast", cost_label: "$12 adults" })).toMatchObject({ action: "updated", publish_state: "published" });
+    expect(store).toHaveLength(1); expect(store[0].costLabel).toBe("$12 adults");
+    store[0].publishState = "rejected";
+    expect(go()).toMatchObject({ action: "updated", publish_state: "rejected" });
+    expect(go({ town: "reading" }).action).toBe("rejected"); expect(store).toHaveLength(1);
+    expect(prune(store, at("2027-01-20T10:00"))).toHaveLength(1); expect(prune(store, at("2027-02-01T10:00"))).toHaveLength(0);
+  });
   it("never overwrites a human edit or erases a photo", () => {
     const patch = mergePatch({ lockedFields: ["title"], imageUrl: "a" } as unknown as EventRow, { ...run({}).row!, title: "Changed" });
     expect(patch).not.toHaveProperty("title"); expect(patch).not.toHaveProperty("imageUrl"); expect(patch.costLabel).toBe("$10 adults");

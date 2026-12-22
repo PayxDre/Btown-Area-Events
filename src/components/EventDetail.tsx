@@ -3,6 +3,7 @@ import { useState } from "react";
 import { CalendarPlus, Check, ExternalLink, Heart, Navigation, Plus, Share2 } from "lucide-react";
 import { AGE_GROUPS, CATEGORIES, SETTINGS, TICKET_STATUSES, TIME_WINDOWS, labelOf } from "@/lib/constants";
 import { directions, googleUrl, shareText } from "@/lib/calendar";
+import { asset, siteUrl } from "@/lib/site";
 import { fmtDay, fmtWhen, dayKey } from "@/lib/time";
 import type { Drive, EventView } from "@/lib/types";
 import { DriveLabel, StatusBadge, TownPill, Visual } from "./EventCard";
@@ -43,9 +44,9 @@ export function EventDetail({ e, drive, heading: H = "h2" }: { e: EventView; dri
         {e.status === "check_source" && <p className="rounded-lg bg-goldsoft p-3 text-sm">We couldn&apos;t confirm every detail. Check the source page before you go.</p>}
         <div className="flex flex-wrap gap-2">
           <a className="btn btn-main" href={directions(e)} target="_blank" rel="noopener"><Navigation className="size-4" aria-hidden />Directions</a>
-          {!e.isStanding && <a className="btn" href={`/api/ics?stop=${e.id}`}><CalendarPlus className="size-4" aria-hidden />Add to Calendar</a>}
+          {!e.isStanding && <a className="btn" href={asset(`/events/${e.slug}/event.ics`)}><CalendarPlus className="size-4" aria-hidden />Add to Calendar</a>}
           {google && <a className="btn" href={google} target="_blank" rel="noopener">Google Calendar</a>}
-          <button className="btn" onClick={() => shareOrCopy(shareText(e, `${location.origin}/events/${e.slug}`), setNote)}><Share2 className="size-4" aria-hidden />{note || "Share"}</button>
+          <button className="btn" onClick={() => shareOrCopy(shareText(e, `${siteUrl()}/events/${e.slug}/`), setNote)}><Share2 className="size-4" aria-hidden />{note || "Share"}</button>
           <button className="btn" aria-pressed={isSaved} onClick={() => setSaved(isSaved ? saved.filter((i) => i !== e.id) : [...saved, e.id])}><Heart className={`size-4 ${isSaved ? "fill-red text-red" : ""}`} aria-hidden />{isSaved ? "Saved" : "Save"}</button>
           <button className="btn" aria-pressed={inPlan} disabled={!inPlan && plan.length >= 3} onClick={() => setPlan(inPlan ? plan.filter((i) => i !== e.id) : [...plan, e.id])}>{inPlan ? <Check className="size-4" aria-hidden /> : <Plus className="size-4" aria-hidden />}{inPlan ? "In my day" : plan.length >= 3 ? "My day is full (3)" : "Add to my day"}</button>
         </div>

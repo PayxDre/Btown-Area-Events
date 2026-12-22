@@ -1,0 +1,230 @@
+[
+  {
+    "slug": "colebrookdale-railroad",
+    "name": "Colebrookdale Railroad",
+    "aliases": [
+      "Boyertown Station",
+      "The Secret Valley Line"
+    ],
+    "town": "boyertown",
+    "address": "64 S Washington St, Boyertown, PA 19512",
+    "lat": 40.33122,
+    "lng": -75.63573,
+    "website": "https://www.colebrookdalerailroad.com/"
+  },
+  {
+    "slug": "boyertown-museum",
+    "name": "Boyertown Museum of Historic Vehicles",
+    "aliases": [],
+    "town": "boyertown",
+    "address": "85 S Walnut St, Boyertown, PA 19512",
+    "lat": 40.33349,
+    "lng": -75.6401,
+    "website": "https://boyertownmuseum.org/"
+  },
+  {
+    "slug": "boyertown-community-park",
+    "name": "Boyertown Community Park",
+    "aliases": [
+      "Boyertown Park"
+    ],
+    "town": "boyertown",
+    "address": "417 Madison St, Boyertown, PA 19512",
+    "lat": 40.32463,
+    "lng": -75.6342,
+    "website": "https://www.boyertownborough.org/"
+  },
+  {
+    "slug": "peppermint-stick",
+    "name": "The Peppermint Stick Candy Store",
+    "aliases": [
+      "Peppermint Stick Ice Cream Parlor"
+    ],
+    "town": "boyertown",
+    "address": "26 E Philadelphia Ave, Boyertown, PA 19512",
+    "lat": 40.33315,
+    "lng": -75.63685,
+    "website": null
+  },
+  {
+    "slug": "other-farm",
+    "name": "The Other Farm Brewing Company",
+    "aliases": [
+      "The Other Farm & Forge",
+      "Other Farm Brewing"
+    ],
+    "town": "boyertown",
+    "address": "128 E Philadelphia Ave, Boyertown, PA 19512",
+    "lat": 40.33199,
+    "lng": -75.63543,
+    "website": "https://theotherfarmbrewingcompany.com/"
+  },
+  {
+    "slug": "boyertown-historical-society",
+    "name": "Boyertown Area Historical Society",
+    "aliases": [],
+    "town": "boyertown",
+    "address": "43 S Chestnut St, Boyertown, PA 19512",
+    "lat": 40.33183,
+    "lng": -75.63718,
+    "website": "https://boyertownhistory.org/"
+  },
+  {
+    "slug": "gilbertsville-fire",
+    "name": "Gilbertsville Fire & Rescue",
+    "aliases": [
+      "Gilbertsville Fire Company"
+    ],
+    "town": "gilbertsville",
+    "address": "1454 E Philadelphia Ave, Gilbertsville, PA 19525",
+    "lat": 40.31803,
+    "lng": -75.60907,
+    "website": null
+  },
+  {
+    "slug": "wilsons-local-market",
+    "name": "Wilson's Local Market at Tomorrow's Homestead",
+    "aliases": [
+      "Tomorrow's Homestead",
+      "Wilson's Local Market"
+    ],
+    "town": "gilbertsville",
+    "address": "2412 Swamp Pike, Gilbertsville, PA 19525",
+    "lat": 40.27963,
+    "lng": -75.56817,
+    "website": "https://www.tomorrowshomestead.com/wilsonslocalmarket"
+  },
+  {
+    "slug": "althouse-arboretum",
+    "name": "Althouse Arboretum",
+    "aliases": [],
+    "town": "pottstown",
+    "address": "1794 Gilbertsville Rd, Pottstown, PA 19464",
+    "lat": 40.28823,
+    "lng": -75.63483,
+    "website": "https://www.green-allies.org/althouse-arboretum/"
+  },
+  {
+    "slug": "pcdc",
+    "name": "Pottstown Children's Discovery Center",
+    "aliases": [
+      "PCDC"
+    ],
+    "town": "pottstown",
+    "address": "95 S Hanover St, Pottstown, PA 19464",
+    "lat": 40.24492,
+    "lng": -75.6515,
+    "website": "https://www.pottstowndiscoverykids.org/"
+  },
+  {
+    "slug": "carousel",
+    "name": "Carousel at Pottstown",
+    "aliases": [
+      "The Carousel at Pottstown"
+    ],
+    "town": "pottstown",
+    "address": "30 W King St, Pottstown, PA 19464",
+    "lat": 40.24737,
+    "lng": -75.65646,
+    "website": "https://www.carouselatpottstown.org/"
+  },
+  {
+    "slug": "sunnybrook",
+    "name": "SunnyBrook Ballroom",
+    "aliases": [
+      "SoulJoel's at SunnyBrook"
+    ],
+    "town": "pottstown",
+    "address": "50 Sunnybrook Rd, Pottstown, PA 19464",
+    "lat": 40.24617,
+    "lng": -75.61055,
+    "website": "https://souljoels.com/"
+  },
+  {
+    "slug": "sly-fox",
+    "name": "Sly Fox Brewery & Tastin' Room",
+    "aliases": [
+      "Sly Fox Brewhouse & Eatery",
+      "Sly Fox Brewing Company"
+    ],
+    "town": "pottstown",
+    "address": "331 Circle of Progress Dr, Pottstown, PA 19464",
+    "lat": 40.26545,
+    "lng": -75.66852,
+    "website": "https://www.slyfoxbeer.com/"
+  },
+  {
+    "slug": "riverfront-park",
+    "name": "Riverfront Park",
+    "aliases": [
+      "Pottstown Riverfront Park",
+      "Schuylkill River Trail Pottstown Trailhead"
+    ],
+    "town": "pottstown",
+    "address": "140 College Dr, Pottstown, PA 19464",
+    "lat": 40.2438,
+    "lng": -75.6532,
+    "website": "https://schuylkillriver.org/"
+  },
+  {
+    "slug": "memorial-park",
+    "name": "Memorial Park",
+    "aliases": [
+      "Pottstown Memorial Park",
+      "Fountain of Youth Spray Park"
+    ],
+    "town": "pottstown",
+    "address": "255 Manatawny St, Pottstown, PA 19464",
+    "lat": 40.25206,
+    "lng": -75.65516,
+    "website": null
+  },
+  {
+    "slug": "norco-fire",
+    "name": "Norco Fire Company",
+    "aliases": [
+      "Norco Fire Co."
+    ],
+    "town": "pottstown",
+    "address": "144 W Schuylkill Rd, Pottstown, PA 19465",
+    "lat": 40.23268,
+    "lng": -75.6566,
+    "website": null
+  },
+  {
+    "slug": "north-end-fire",
+    "name": "North End Fire Company",
+    "aliases": [
+      "North End Fire Co."
+    ],
+    "town": "pottstown",
+    "address": "301 Prospect St, Pottstown, PA 19464",
+    "lat": 40.25913,
+    "lng": -75.63406,
+    "website": null
+  },
+  {
+    "slug": "boyertown-library",
+    "name": "Boyertown Community Library",
+    "aliases": [
+      "J. K. Boyer Boyertown Community Library"
+    ],
+    "town": "boyertown",
+    "address": "24 N Reading Ave, Boyertown, PA 19512",
+    "lat": 40.33375,
+    "lng": -75.63711,
+    "website": "https://www.boyertownborough.org/calendar.aspx"
+  },
+  {
+    "slug": "pottstown-library",
+    "name": "Pottstown Regional Public Library",
+    "aliases": [
+      "Pottstown Regional Library"
+    ],
+    "town": "pottstown",
+    "address": "500 E High St, Pottstown, PA 19464",
+    "lat": 40.24437,
+    "lng": -75.64185,
+    "website": null
+  }
+]

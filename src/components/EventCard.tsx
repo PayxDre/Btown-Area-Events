@@ -1,13 +1,14 @@
 "use client";
 import { createElement } from "react";
-import { Baby, Bike, Beer, BookOpen, Car, Flame, Heart, Landmark, Music, Palette, PartyPopper, Snowflake, Sprout, Star, TrainFront, Trees, Utensils, Accessibility, type LucideIcon } from "lucide-react";
+import { Baby, Bike, Beer, BookOpen, Car, Flame, Heart, Landmark, Mic, Music, Palette, PartyPopper, Snowflake, Sprout, Star, TrainFront, Trees, Utensils, Accessibility, type LucideIcon } from "lucide-react";
 import { AGE_GROUPS, SETTINGS, STATUSES, TICKET_STATUSES, labelOf, townOf } from "@/lib/constants";
 import { mapsUrl } from "@/lib/geo";
+import { asset } from "@/lib/site";
 import { fmtWhen } from "@/lib/time";
 import type { Drive, EventView } from "@/lib/types";
 
 const ICONS: Record<string, LucideIcon> = {
-  festivals: PartyPopper, "live-music": Music, crafts: Palette, play: Baby, "trains-rides": TrainFront, "fire-company": Flame, "farms-markets": Sprout,
+  festivals: PartyPopper, "live-music": Music, shows: Mic, crafts: Palette, play: Baby, "trains-rides": TrainFront, "fire-company": Flame, "farms-markets": Sprout,
   museums: Landmark, "food-family": Utensils, "food-adult": Beer, parks: Trees, seasonal: Snowflake, sensory: Accessibility, "youth-sports": Bike, library: BookOpen,
 };
 export const iconFor = (e: EventView) => ICONS[e.categories[0]] ?? PartyPopper;
@@ -18,7 +19,7 @@ export function Visual({ e, big }: { e: EventView; big?: boolean }) {
   if (e.imageUrl) return (
     <figure className={`relative overflow-hidden bg-line ${box}`}>
       {/* eslint-disable-next-line @next/next/no-img-element -- already resized to WebP on upload */}
-      <img src={e.imageUrl} alt={`${e.title} at ${e.venueName}`} loading="lazy" className={`size-full ${big ? "object-contain" : "object-cover"}`} />
+      <img src={asset(e.imageUrl)} alt={`${e.title} at ${e.venueName}`} loading="lazy" className={`size-full ${big ? "object-contain" : "object-cover"}`} />
       {big && e.imageCredit && <figcaption className="absolute right-0 bottom-0 bg-ink/75 px-2 py-0.5 text-xs text-white">{e.imageCredit}</figcaption>}
     </figure>
   );
@@ -52,7 +53,7 @@ export function EventCard({ e, drive, saved, onSave, onOpen, compact, label, ope
           {e.editorsPick && !label && <span className="rounded-full bg-gold px-2.5 py-0.5 text-xs font-bold">Editor&apos;s Pick</span>}
         </div>
         <h3 className="text-lg leading-snug font-bold">
-          <a href={`/events/${e.slug}`} onClick={(ev) => { if (!ev.metaKey && !ev.ctrlKey && !ev.shiftKey) { ev.preventDefault(); onOpen(); } }} className="underline-offset-4 hover:underline">{e.title}</a>
+          <a href={asset(`/events/${e.slug}/`)} onClick={(ev) => { if (!ev.metaKey && !ev.ctrlKey && !ev.shiftKey) { ev.preventDefault(); onOpen(); } }} className="underline-offset-4 hover:underline">{e.title}</a>
         </h3>
         <p className="text-sm font-semibold">{e.isStanding ? e.hoursNote ?? "Check hours before you go" : fmtWhen(e)}</p>
         {openNote && <p className="text-sm font-semibold text-red">{openNote}</p>}

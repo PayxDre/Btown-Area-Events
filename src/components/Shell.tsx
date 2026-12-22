@@ -10,13 +10,13 @@ export function SiteHeader() {
           <span className="flex gap-1" aria-hidden>{TOWNS.map((t) => <i key={t.id} className="size-3 rounded-full ring-2 ring-white" style={{ background: t.color }} />)}</span>
           {SITE_NAME}
         </Link>
-        <Link href="/submit" className="inline-flex min-h-11 items-center rounded-lg px-3 text-sm font-semibold underline-offset-4 hover:underline">Add an event</Link>
+        <p className="hidden text-sm sm:block">Boyertown, Gilbertsville &amp; Pottstown</p>
       </div>
     </header>
   );
 }
 export function SiteFooter() {
-  const links = [["This weekend", "/this-weekend"], ["Today", "/today"], ["Boyertown", "/boyertown"], ["Gilbertsville", "/gilbertsville"], ["Pottstown", "/pottstown"], ["Rainy day", "/indoor-rainy-day"], ["Free", "/free"], ["Toddlers", "/toddlers"], ["Add an event", "/submit"]];
+  const links = [["This weekend", "/this-weekend"], ["Today", "/today"], ["Boyertown", "/boyertown"], ["Gilbertsville", "/gilbertsville"], ["Pottstown", "/pottstown"], ["Rainy day", "/indoor-rainy-day"], ["Free", "/free"], ["Toddlers", "/toddlers"]];
   return (
     <footer className="mt-12 border-t border-line pb-28">
       <div className="mx-auto max-w-6xl px-4 py-8 text-sm text-soft">

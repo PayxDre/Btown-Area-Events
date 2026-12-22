@@ -19,7 +19,7 @@ function fold(line: string) {
 export function buildIcs(stops: Stop[], site: string, now = new Date()) {
   const lines = ["BEGIN:VCALENDAR", "VERSION:2.0", "PRODID:-//Three Towns//Events//EN", "CALSCALE:GREGORIAN", "METHOD:PUBLISH"];
   for (const { event: e, start, end } of stops) {
-    const url = `${site}/events/${e.slug}`;
+    const url = `${site}/events/${e.slug}/`;
     lines.push("BEGIN:VEVENT", `UID:${e.id}-${stamp(start)}@threetowns`, `DTSTAMP:${stamp(now)}`, `DTSTART:${stamp(start)}`, `DTEND:${stamp(end)}`,
       `SUMMARY:${esc(e.title)}`, `LOCATION:${esc(`${e.venueName}, ${e.address}`)}`, `DESCRIPTION:${esc(`${e.description}\n\nCost: ${e.costLabel}\n${e.sourceUrl ?? url}`)}`, `URL:${url}`, "END:VEVENT");
   }

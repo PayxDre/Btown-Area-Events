@@ -1,41 +1,23 @@
 # Three Towns
 
-Events and things to do in Boyertown (19512), Gilbertsville (19525) and Pottstown (19464), PA. Nothing from farther away.
+Events in Boyertown (19512), Gilbertsville (19525) and Pottstown (19464), PA.
 
-Next.js 16, TypeScript, Tailwind, Postgres with Drizzle, Supabase Storage, Leaflet, OSRM, Open-Meteo, Resend. The server never scrapes: events arrive through an API-key-protected endpoint, the public form, or `/admin`.
+**Site:** https://payxdre.github.io/btown-area-events/
 
-## Run it locally
+The site is plain files on GitHub Pages: no database, no hosting account, no keys. Claude searches twice a week, saves what it finds in `data/events.json`, and publishes. The steps are in [docs/SCOUTING.md](docs/SCOUTING.md).
 
-```bash
-npm install
-cp .env.example .env.local   # fill in DATABASE_URL, INGEST_API_KEY, ADMIN_PASSWORD, SESSION_SECRET
-npm run db:migrate && npm run db:seed
-npm run dev
-```
+## Turn on the site (once)
 
-Checks: `npm test`, `npm run typecheck`, `npm run lint`, and `bash scripts/smoke.sh` against a running local server.
+Repo **Settings > Pages**. Under "Build and deployment", set Source to **Deploy from a branch**, choose `gh-pages` and `/ (root)`, and save.
 
-## Put it online
+## Commands
 
-1. **Supabase**: create a project. Copy the *Transaction pooler* connection string, the project URL, and the secret (service role) key.
-2. **Vercel**: import this repository and set the branch. Add the environment variables from `.env.example`. Deploy.
-
-The first deploy creates the tables and loads the starting venues. The photo bucket is created on the first upload. Every table has row-level security on with no policies, so Supabase's public API can't read it.
-
-Email is off until `RESEND_API_KEY` and `DIGEST_FROM` are set. Sending is a button in `/admin`; nothing is emailed automatically.
-
-The default routing server is OSRM's public demo. It is fine for this size because every result is cached. Set `MAPBOX_TOKEN` or `OSRM_URL` if traffic grows.
-
-## Ingest API
-
-All calls need `Authorization: Bearer $INGEST_API_KEY`.
-
-| Call | What it does |
+| Command | What it does |
 |---|---|
-| `GET /api/ingest/upcoming?days=30` | Everything listed or waiting, plus known venues |
-| `POST /api/ingest/upload-image` | Multipart `file` or JSON `image_base64`, up to 4 MB. Returns `url` |
-| `POST /api/ingest/events` | JSON array, up to 100. Waits in `/admin` unless `?autoPublish=true` |
+| `npm run dev` | Preview at http://localhost:3000/btown-area-events/ |
+| `npm run events -- file.json` | Check and add events (`--hold`, `--dry-run`) |
+| `npm run photo -- picture.jpg short-name` | Shrink a photo and save it |
+| `npm run publish-site` | Build and put the site online |
+| `npm test` | Tests |
 
-It refuses places outside the three towns, past dates, Yelp links and hotlinked photos. The same event sent twice updates one listing. Fields a person edited in `/admin` are never overwritten, and rejected events stay rejected.
-
-Field list and scouting steps: [docs/SCOUTING.md](docs/SCOUTING.md).
+Weather comes from Open-Meteo. Drive times come from the public OSRM server and are worked out when events are added; other ZIP codes are looked up in the visitor's browser. To use your own domain, set `NEXT_PUBLIC_SITE_ORIGIN` and `NEXT_PUBLIC_BASE_PATH` when building.
