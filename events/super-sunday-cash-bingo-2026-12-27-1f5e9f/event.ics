@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:166e44a5-ca73-4a4f-9f5c-2735feac4879-20261227T223000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20261227T223000Z
+DTEND:20261228T000000Z
+SUMMARY:Super Sunday Cash Bingo
+LOCATION:State Street Entertainment Hall\, 799 State St Unit 50\, Pottstown
+ \, PA 19464
+DESCRIPTION:Cash bingo that raises money for transplant patients. The card 
+ price isn't posted\, so check with Transplant Alliance Bingo.\n\nCost: Not
+  listed. Check with the organizer\nhttps://www.facebook.com/events/1008274
+ 909014679/
+URL:https://payxdre.github.io/Btown-Area-Events/events/super-sunday-cash-bi
+ ngo-2026-12-27-1f5e9f/
+END:VEVENT
+END:VCALENDAR

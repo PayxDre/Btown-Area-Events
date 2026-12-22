@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:201b2e9b-b885-4664-9367-66e316ee4b07-20270116T220000Z@threetowns
+DTSTAMP:20261222T145124Z
+DTSTART:20270116T220000Z
+DTEND:20270117T040000Z
+SUMMARY:Mardi Gras Beef & Beverage at Norco Fire Company
+LOCATION:Norco Fire Company\, 144 W Schuylkill Rd\, Pottstown\, PA 19465
+DESCRIPTION:Food\, drinks and a Mardi Gras theme to raise money for the fir
+ e company. For ages 21 and up. Buy tickets online ahead of time.\n\nCost: 
+ $30 in advance online\nhttps://www.facebook.com/events/1442451361366761/
+URL:https://payxdre.github.io/Btown-Area-Events/events/mardi-gras-beef-and-
+ beverage-at-norco-fire-company-2027-01-16-e2ebb8/
+END:VEVENT
+END:VCALENDAR

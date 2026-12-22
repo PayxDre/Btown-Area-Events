@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e595c461-a0d1-4bdd-8d31-beac0fa66da5-20270108T230000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20270108T230000Z
+DTEND:20270109T020000Z
+SUMMARY:Free Live Music at Gatsby's Pub: Josh Slocomb
+LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:Josh Slocomb plays the pub inside SunnyBrook. No ticket needed.
+ \n\nCost: Free\nhttps://www.facebook.com/events/4743633585957356/
+URL:https://payxdre.github.io/Btown-Area-Events/events/free-live-music-at-g
+ atsbys-pub-josh-slocomb-2027-01-08-0656d3/
+END:VEVENT
+END:VCALENDAR

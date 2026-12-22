@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:129a3a65-bb30-40d7-adf4-db3ad16009aa-20261225T000000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20261225T000000Z
+DTEND:20261225T013000Z
+SUMMARY:Christmas Eve Service at The Village Church
+LOCATION:The Village Church Pottstown\, 1045 Beech St\, Pottstown\, PA 1946
+ 4
+DESCRIPTION:An evening Christmas Eve service on Beech Street\, about an hou
+ r and a half long.\n\nCost: Free\nhttps://www.facebook.com/events/14927774
+ 29717111/
+URL:https://payxdre.github.io/Btown-Area-Events/events/christmas-eve-servic
+ e-at-the-village-church-2026-12-24-d71d0b/
+END:VEVENT
+END:VCALENDAR

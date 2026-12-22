@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:44be6ff0-7e1e-43c9-ac59-c5e2eeca4572-20270110T170000Z@threetowns
+DTSTAMP:20261222T145124Z
+DTSTART:20270110T170000Z
+DTEND:20270110T230000Z
+SUMMARY:Cousins Maine Lobster Truck at Sunset Hill Brewing
+LOCATION:Sunset Hill Brewing Company\, 2782 Leidy Rd\, Gilbertsville\, PA 1
+ 9525
+DESCRIPTION:The lobster roll truck parks at the brewery for the afternoon. 
+ Order from the truck and grab a beer inside.\n\nCost: Pay for what you ord
+ er\nhttps://www.facebook.com/events/1634542444559082/
+URL:https://payxdre.github.io/Btown-Area-Events/events/cousins-maine-lobste
+ r-truck-at-sunset-hill-brewing-2027-01-10-0b1c3d/
+END:VEVENT
+END:VCALENDAR

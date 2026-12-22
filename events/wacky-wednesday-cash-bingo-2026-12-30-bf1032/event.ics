@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:32087c09-5519-41d3-b009-6f908942d962-20261230T233000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20261230T233000Z
+DTEND:20261231T010000Z
+SUMMARY:Wacky Wednesday Cash Bingo
+LOCATION:State Street Entertainment Hall\, 799 State St Unit 50\, Pottstown
+ \, PA 19464
+DESCRIPTION:Midweek cash bingo that raises money for transplant patients. T
+ he card price isn't posted\, so check with Transplant Alliance Bingo.\n\nC
+ ost: Not listed. Check with the organizer\nhttps://www.facebook.com/events
+ /2105804083403377/
+URL:https://payxdre.github.io/Btown-Area-Events/events/wacky-wednesday-cash
+ -bingo-2026-12-30-bf1032/
+END:VEVENT
+END:VCALENDAR

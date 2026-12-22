@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:768e1893-1348-4227-874a-9bf9cb77f720-20261222T050000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20261222T050000Z
+DTEND:20261225T045900Z
+SUMMARY:Christmas Cake Pop Sale at One Bite Bakery
+LOCATION:One Bite Bakery LLC\, 2 Brookview Dr\, Boyertown\, PA 19512
+DESCRIPTION:One Bite Bakery is selling Christmas cake pops and treats throu
+ gh December 24. Daily hours aren't clear\, so message them before you driv
+ e over.\n\nCost: Free to stop in\, pay for treats\nhttps://www.facebook.co
+ m/events/1936398884017243/
+URL:https://payxdre.github.io/Btown-Area-Events/events/christmas-cake-pop-s
+ ale-at-one-bite-bakery-2026-12-22-632067/
+END:VEVENT
+END:VCALENDAR

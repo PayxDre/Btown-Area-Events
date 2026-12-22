@@ -5,15 +5,14 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4aadfb64-7935-48b0-a3e1-9178aee3051c-20261231T010000Z@threetowns
-DTSTAMP:20261222T110706Z
+DTSTAMP:20261222T145125Z
 DTSTART:20261231T010000Z
 DTEND:20261231T023000Z
 SUMMARY:Mid Week Laughs with Jay Yoder
 LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
-DESCRIPTION:Working comics test new material in a low-key show. The ticket 
- page mentions both December 28 and December 30\, so check the date before 
- you go.\n\nCost: $5\nhttps://souljoels.com/shop/tickets/midweeklaughsdecem
- ber30th/
+DESCRIPTION:Working comics test new material in a low-key show. Doors open 
+ at 7:30 PM.\n\nCost: $5\nhttps://souljoels.com/shop/tickets/midweeklaughsd
+ ecember30th/
 URL:https://payxdre.github.io/Btown-Area-Events/events/mid-week-laughs-with
  -jay-yoder-2026-12-30-d1dd5e/
 END:VEVENT

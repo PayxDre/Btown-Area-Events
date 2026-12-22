@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:20308b78-9303-4492-bd37-0093adc45bb5-20270103T220000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20270103T220000Z
+DTEND:20270103T233000Z
+SUMMARY:$1\,000 Cash Bingo at Norco Fire Company
+LOCATION:Norco Fire Company\, 144 W Schuylkill Rd\, Pottstown\, PA 19465
+DESCRIPTION:Bingo at the fire hall with a $1\,000 jackpot. Doors open at 3:
+ 30 PM and games start at 5. Pennsylvania sets a minimum age of 18 for cash
+  bingo. The card price isn't posted.\n\nCost: Not listed. Check with the o
+ rganizer\nhttps://www.facebook.com/events/4614329055501174/
+URL:https://payxdre.github.io/Btown-Area-Events/events/1-000-cash-bingo-at-
+ norco-fire-company-2027-01-03-7d734b/
+END:VEVENT
+END:VCALENDAR

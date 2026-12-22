@@ -1,0 +1,7 @@
+:HL["/Btown-Area-Events/_next/static/chunks/43n2ijm-hb84j.css","style"]
+:HL["/Btown-Area-Events/_next/static/media/cb4b92673aedbbad-s.p.0-95eo-012xnf.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+:HL["/Btown-Area-Events/_next/static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
+3:[["children",{"s":"__PAGE__","h":160}]]
+2:[["children",{"s":{"n":"slug","t":"d","k":"monday-trivia-at-j-j-ratigan-brewing-2027-01-11-1564e4","s":[]},"h":131168,"c":"$Q3"}]]
+1:[["children",{"s":"events","h":262240,"c":"$Q2"}]]
+0:{"b":"qQ15Ivh7UkGzJtjOPfOhq","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:14684def-b567-4d21-be7d-420e71bd7f2c-20261227T230000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20261227T230000Z
+DTEND:20261228T023000Z
+SUMMARY:Magical Lights on Marisa (Sunday)
+LOCATION:Magical Lights on Marisa\, 103 Marisa Ln\, Gilbertsville\, PA 1952
+ 5
+DESCRIPTION:A home light show on a residential street. It restarts every ha
+ lf hour from 6 PM\, so there's no need to arrive right at the start. Pleas
+ e be considerate of the neighbors.\n\nCost: Free\nhttps://www.facebook.com
+ /events/1769854571437423/
+URL:https://payxdre.github.io/Btown-Area-Events/events/magical-lights-on-ma
+ risa-sunday-2026-12-27-ae7116/
+END:VEVENT
+END:VCALENDAR

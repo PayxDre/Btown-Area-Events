@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e3b8cdb5-ddcc-4209-bfe3-74175f8c3061-20270116T150000Z@threetowns
+DTSTAMP:20261222T145124Z
+DTSTART:20270116T150000Z
+DTEND:20270116T163000Z
+SUMMARY:Winter Seed Sowing Workshop with New Hanover Parks
+LOCATION:New Hanover Township Parks & Rec\, 2943 N Charlotte St\, Gilbertsv
+ ille\, PA 19525
+DESCRIPTION:A short talk on starting seeds outdoors in winter\, then you pl
+ ant some yourself. Cost and sign-up details aren't posted\, so check with 
+ New Hanover Township Parks & Rec.\n\nCost: Not listed. Check with the orga
+ nizer\nhttps://www.facebook.com/events/1836014584334024/
+URL:https://payxdre.github.io/Btown-Area-Events/events/winter-seed-sowing-w
+ orkshop-with-new-hanover-parks-2027-01-16-f8ac07/
+END:VEVENT
+END:VCALENDAR

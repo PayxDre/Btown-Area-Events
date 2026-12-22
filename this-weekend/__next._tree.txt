@@ -3,4 +3,4 @@
 :HL["/Btown-Area-Events/_next/static/media/ccec9650a2860370-s.p.1n39pr48h_zbv.woff2","font",{"crossOrigin":"","type":"font/woff2"}]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":{"n":"landing","t":"d","k":"this-weekend","s":["events"]},"h":131168,"c":"$Q2"}]]
-0:{"b":"IqiWq1-qNO4uEsUMxzHjV","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}
+0:{"b":"qQ15Ivh7UkGzJtjOPfOhq","t":{"t":{"s":"","h":262224,"c":"$Q1"}}}

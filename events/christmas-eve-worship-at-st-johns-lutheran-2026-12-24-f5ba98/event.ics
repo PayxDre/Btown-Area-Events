@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:1bbb5584-e591-48d5-88cb-aa1c00690acf-20261224T200000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20261224T200000Z
+DTEND:20261224T213000Z
+SUMMARY:Christmas Eve Worship at St. John's Lutheran
+LOCATION:St. John's Lutheran Church\, 45 N Reading Ave\, Boyertown\, PA 195
+ 12
+DESCRIPTION:A 3 PM service with organ\, violin and harp. There's also an 8 
+ PM candlelight service that night and a Christmas Day service.\n\nCost: Fr
+ ee\nhttps://www.facebook.com/events/1177191881463692/
+URL:https://payxdre.github.io/Btown-Area-Events/events/christmas-eve-worshi
+ p-at-st-johns-lutheran-2026-12-24-f5ba98/
+END:VEVENT
+END:VCALENDAR

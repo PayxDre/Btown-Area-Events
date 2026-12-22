@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:5f2bb585-103b-4de0-a49c-6b5767d16474-20270112T000000Z@threetowns
+DTSTAMP:20261222T145124Z
+DTSTART:20270112T000000Z
+DTEND:20270112T020000Z
+SUMMARY:Monday Trivia at J.J. Ratigan Brewing
+LOCATION:J.J. Ratigan Brewing Company\, 227 E High St\, Pottstown\, PA 1946
+ 4
+DESCRIPTION:Weekly trivia at the brewery on High Street. Facebook gives the
+  end time as both 9 and 10 PM.\n\nCost: Not listed. Check with the organiz
+ er\nhttps://www.facebook.com/events/1845243182847048/
+URL:https://payxdre.github.io/Btown-Area-Events/events/monday-trivia-at-j-j
+ -ratigan-brewing-2027-01-11-1564e4/
+END:VEVENT
+END:VCALENDAR

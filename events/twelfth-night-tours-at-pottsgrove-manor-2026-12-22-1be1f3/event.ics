@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ea75b760-f702-47c5-9ca1-acda830bc5e0-20261222T050000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20261222T050000Z
+DTEND:20270111T045900Z
+SUMMARY:Twelfth Night Tours at Pottsgrove Manor
+LOCATION:Pottsgrove Manor\, 100 W King St\, Pottstown\, PA 19464
+DESCRIPTION:See a 1750s house decorated for an 18th-century Christmas. Open
+  10 AM to 4 PM on December 22 and 23\, and tours run through January 10. I
+ n past years it was closed Mondays\, Christmas Eve and Day\, and New Year'
+ s Eve and Day\, so check hours first.\n\nCost: Free in past years\, $2 don
+ ation suggested\nhttps://www.facebook.com/events/1916413429010527/
+URL:https://payxdre.github.io/Btown-Area-Events/events/twelfth-night-tours-
+ at-pottsgrove-manor-2026-12-22-1be1f3/
+END:VEVENT
+END:VCALENDAR

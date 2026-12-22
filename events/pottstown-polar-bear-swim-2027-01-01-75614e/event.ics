@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b054ce9f-c5fe-4d97-aa47-1a6d9cf4da46-20270101T143000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20270101T143000Z
+DTEND:20270101T160000Z
+SUMMARY:Pottstown Polar Bear Swim
+LOCATION:Riverfront Park\, 140 College Dr\, Pottstown\, PA 19464
+DESCRIPTION:Jump in the Schuylkill on New Year's morning\, or just come to 
+ watch. Sign-in is at 9:30 AM\, the plunge is at 10:30\, and there's a bonf
+ ire to warm up by. Weather has postponed it before\, so check that morning
+ .\n\nCost: Free\nhttps://www.facebook.com/events/3683008848533280/
+URL:https://payxdre.github.io/Btown-Area-Events/events/pottstown-polar-bear
+ -swim-2027-01-01-75614e/
+END:VEVENT
+END:VCALENDAR

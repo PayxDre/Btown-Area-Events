@@ -1,0 +1,18 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:cf035194-ae51-4276-bd71-9c9188ccd645-20270108T233000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20270108T233000Z
+DTEND:20270109T023000Z
+SUMMARY:David Cunningham at The Alley Bar & Garden
+LOCATION:The Alley Bar & Garden\, 228 E High St\, Pottstown\, PA 19464
+DESCRIPTION:An acoustic set at a downtown bar on High Street. No cover.\n\n
+ Cost: Free\nhttps://www.facebook.com/events/1840576470302975/
+URL:https://payxdre.github.io/Btown-Area-Events/events/david-cunningham-at-
+ the-alley-bar-and-garden-2027-01-08-f9cdfa/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:102931f6-1412-4523-a796-ffe1bc8c1219-20261223T000000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20261223T000000Z
+DTEND:20261223T030000Z
+SUMMARY:Trivia Night at Artillery Brewing
+LOCATION:Artillery Brewing\, 305 E High St\, Pottstown\, PA 19464
+DESCRIPTION:Evening trivia at the downtown taproom. The brewery has listed 
+ its hours as Wednesday to Sunday\, so confirm this Tuesday night before yo
+ u go.\n\nCost: Free to play\, $5 pints for players\nhttps://www.facebook.c
+ om/events/764781673356941/
+URL:https://payxdre.github.io/Btown-Area-Events/events/trivia-night-at-arti
+ llery-brewing-2026-12-22-e65e7d/
+END:VEVENT
+END:VCALENDAR

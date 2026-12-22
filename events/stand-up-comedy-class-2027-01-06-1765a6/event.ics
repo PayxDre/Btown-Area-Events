@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bb93cbc3-5515-4e65-af53-720017ce3287-20270107T000000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20270107T000000Z
+DTEND:20270107T013000Z
+SUMMARY:Stand-Up Comedy Class
+LOCATION:SoulJoel's at SunnyBrook\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:A stand-up comedy workshop at SoulJoel's. See the ticket page f
+ or the price and the full schedule.\n\nCost: Ticketed. See the event page 
+ for the price\nhttps://www.facebook.com/events/1809490873685153/
+URL:https://payxdre.github.io/Btown-Area-Events/events/stand-up-comedy-clas
+ s-2027-01-06-1765a6/
+END:VEVENT
+END:VCALENDAR

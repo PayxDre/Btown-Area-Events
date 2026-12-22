@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:c11165bb-90be-49a7-9d31-8fe583404d1a-20270108T230000Z@threetowns
+DTSTAMP:20261222T145125Z
+DTSTART:20270108T230000Z
+DTEND:20270109T020000Z
+SUMMARY:ABBA by Candlelight
+LOCATION:Trinity Reformed UCC\, 60 N Hanover St\, Pottstown\, PA 19464
+DESCRIPTION:An ABBA tribute concert by candlelight in a Pottstown church. B
+ uy tickets ahead from Lumos Experiences.\n\nCost: Ticketed. See the event 
+ page for the price\nhttps://www.facebook.com/events/989191854235271/
+URL:https://payxdre.github.io/Btown-Area-Events/events/abba-by-candlelight-
+ 2027-01-08-138bff/
+END:VEVENT
+END:VCALENDAR
