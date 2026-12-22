@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:c2888507-a5b4-4142-ad9c-c404b3019fa2-20270116T160000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104354Z
 DTSTART:20270116T160000Z
 DTEND:20270116T210000Z
 SUMMARY:Health and Wellness Expo
@@ -14,7 +14,7 @@ DESCRIPTION:Local health and wellness vendors fill the ballroom for the fou
  rth year. Walk around at your own pace. Reserve online if you want a free 
  shopping bag.\n\nCost: Free\nhttps://souljoels.com/shop/tickets/healthandw
  ellnessexpo2026/
-URL:https://payxdre.github.io/btown-area-events/events/health-and-wellness-
+URL:https://payxdre.github.io/Btown-Area-Events/events/health-and-wellness-
  expo-2027-01-16-5c54ec/
 END:VEVENT
 END:VCALENDAR

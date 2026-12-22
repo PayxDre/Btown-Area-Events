@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:13deb1c8-d281-4b99-a06b-8c2c974c053a-20270115T163000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104354Z
 DTSTART:20270115T163000Z
 DTEND:20270115T180000Z
 SUMMARY:Preschool Story Time
@@ -14,7 +14,7 @@ LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
 DESCRIPTION:A book and a craft for ages 3 to 5. Signing up is encouraged bu
  t not required.\n\nCost: Free\nhttps://www.boyertownborough.org/Calendar.a
  spx?EID=959
-URL:https://payxdre.github.io/btown-area-events/events/preschool-story-time
+URL:https://payxdre.github.io/Btown-Area-Events/events/preschool-story-time
  -2027-01-15-387126/
 END:VEVENT
 END:VCALENDAR

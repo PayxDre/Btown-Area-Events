@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:d1b42ae0-3e12-4ce9-bade-789d0cbb9867-20261227T050000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104355Z
 DTSTART:20261227T050000Z
 DTEND:20261231T045900Z
 SUMMARY:Snowflake Special Train Rides
@@ -15,7 +15,7 @@ DESCRIPTION:A 90-minute round trip through the Secret Valley in heated vint
  arture times are only on the booking page\, so pick one there first.\n\nCo
  st: $50 adults\, $25 ages 2-12\, $15 under 2\nhttps://www.colebrookdalerai
  lroad.com/excursion/snowflake-special/
-URL:https://payxdre.github.io/btown-area-events/events/snowflake-special-tr
+URL:https://payxdre.github.io/Btown-Area-Events/events/snowflake-special-tr
  ain-rides-2026-12-27-092d03/
 END:VEVENT
 END:VCALENDAR

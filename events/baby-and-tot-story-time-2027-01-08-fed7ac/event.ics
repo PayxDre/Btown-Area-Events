@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:66fceda4-fb19-4848-9ace-1cb06eea19a9-20270108T153000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104355Z
 DTSTART:20270108T153000Z
 DTEND:20270108T170000Z
 SUMMARY:Baby & Tot Story Time
@@ -13,7 +13,7 @@ LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
  512
 DESCRIPTION:Songs\, short books and playtime for ages 0 to 2.\n\nCost: Free
  \nhttps://www.boyertownborough.org/Calendar.aspx?EID=954
-URL:https://payxdre.github.io/btown-area-events/events/baby-and-tot-story-t
+URL:https://payxdre.github.io/Btown-Area-Events/events/baby-and-tot-story-t
  ime-2027-01-08-fed7ac/
 END:VEVENT
 END:VCALENDAR

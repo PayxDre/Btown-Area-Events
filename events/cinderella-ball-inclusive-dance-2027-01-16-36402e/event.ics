@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:110f07f5-8406-4f78-8266-a2abe6f225ec-20270116T230000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104354Z
 DTSTART:20270116T230000Z
 DTEND:20270117T023000Z
 SUMMARY:Cinderella Ball Inclusive Dance
@@ -13,7 +13,7 @@ LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
 DESCRIPTION:A dressed-up dance for people with special needs\, with DJ Bobb
  y. Doors open at 5:30 PM.\n\nCost: $10 in advance\, $15 at the door. Soda 
  and water included\nhttps://souljoels.com/shop/tickets/cinderella/
-URL:https://payxdre.github.io/btown-area-events/events/cinderella-ball-incl
+URL:https://payxdre.github.io/Btown-Area-Events/events/cinderella-ball-incl
  usive-dance-2027-01-16-36402e/
 END:VEVENT
 END:VCALENDAR

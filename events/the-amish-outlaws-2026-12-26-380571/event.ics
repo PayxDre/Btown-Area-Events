@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4bd2a025-701b-4ed1-bd15-d5ddbcc8d624-20261227T010000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104355Z
 DTSTART:20261227T010000Z
 DTEND:20261227T023000Z
 SUMMARY:The Amish Outlaws
@@ -14,7 +14,7 @@ DESCRIPTION:A party cover band in suspenders and straw hats\, playing the b
  ig ballroom. Doors open at 7 PM. Tables of ten are sold in advance.\n\nCos
  t: $20 in advance\, $25 at the door\nhttps://souljoels.com/shop/tickets/am
  ishoutlaws2026/
-URL:https://payxdre.github.io/btown-area-events/events/the-amish-outlaws-20
+URL:https://payxdre.github.io/Btown-Area-Events/events/the-amish-outlaws-20
  26-12-26-380571/
 END:VEVENT
 END:VCALENDAR

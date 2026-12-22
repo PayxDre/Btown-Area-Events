@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a0420d28-7fa4-486b-9a16-0c3a9fde8d32-20270113T220000Z@threetowns
-DTSTAMP:20261222T104102Z
+DTSTAMP:20261222T104354Z
 DTSTART:20270113T220000Z
 DTEND:20270113T233000Z
 SUMMARY:Teens' Just Dance Party
@@ -14,7 +14,7 @@ LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
 DESCRIPTION:Ages 13 to 18 play Just Dance together\, with snacks. Sign up a
  t berkslibraries.org/boyertown-events.\n\nCost: Free\nhttps://www.boyertow
  nborough.org/Calendar.aspx?EID=968
-URL:https://payxdre.github.io/btown-area-events/events/teens-just-dance-par
+URL:https://payxdre.github.io/Btown-Area-Events/events/teens-just-dance-par
  ty-2027-01-13-a32fcf/
 END:VEVENT
 END:VCALENDAR

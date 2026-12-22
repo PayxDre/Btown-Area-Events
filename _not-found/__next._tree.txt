@@ -1,4 +1,4 @@
-:HL["/btown-area-events/_next/static/chunks/43n2ijm-hb84j.css","style"]
+:HL["/Btown-Area-Events/_next/static/chunks/43n2ijm-hb84j.css","style"]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"/_not-found","h":96,"c":"$Q2"}]]
-0:{"b":"syNCECZI-5bXYFi3I7aUc","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"kODHLuMOg4ohmbHRT3gbP","t":{"t":{"s":"","h":80,"c":"$Q1"}}}

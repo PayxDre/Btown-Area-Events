@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5c289d3a-f3cf-49e8-a34f-a115681115f0-20261222T233000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104355Z
 DTSTART:20261222T233000Z
 DTEND:20261223T033000Z
 SUMMARY:All Ages Line Dancing with Boot Scootin Becky
@@ -14,7 +14,7 @@ DESCRIPTION:Beginner lesson from 6:30 to 7 PM\, then open dancing in the bi
  g SunnyBrook ballroom until 10:30. All ages and all levels. Food comes fro
  m Gatsby's Pub until 8:30.\n\nCost: $10\nhttps://souljoels.com/shop/ticket
  s/linedancingdecember22nd/
-URL:https://payxdre.github.io/btown-area-events/events/all-ages-line-dancin
+URL:https://payxdre.github.io/Btown-Area-Events/events/all-ages-line-dancin
  g-with-boot-scootin-becky-2026-12-22-82c2a5/
 END:VEVENT
 END:VCALENDAR

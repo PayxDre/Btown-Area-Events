@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:9b3d5e03-702b-43bb-847d-1d0d5bbed994-20261231T230000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104355Z
 DTSTART:20261231T230000Z
 DTEND:20270101T023000Z
 SUMMARY:New Year's Eve Comedy Show with Dinner
@@ -15,7 +15,7 @@ DESCRIPTION:Anthony DeVito and Greg Stone share the bill. The dinner buffet
  up on December 1\, so check the total at checkout.\n\nCost: $100 with dinn
  er. $125 to stay for the band\nhttps://souljoels.com/shop/tickets/nyedoubl
  ecomedyshow/
-URL:https://payxdre.github.io/btown-area-events/events/new-years-eve-comedy
+URL:https://payxdre.github.io/Btown-Area-Events/events/new-years-eve-comedy
  -show-with-dinner-2026-12-31-89a712/
 END:VEVENT
 END:VCALENDAR

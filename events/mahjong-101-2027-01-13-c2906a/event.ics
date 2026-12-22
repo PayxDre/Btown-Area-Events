@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:43a07b3a-751e-4989-a081-d391381871db-20270113T210000Z@threetowns
-DTSTAMP:20261222T104102Z
+DTSTAMP:20261222T104354Z
 DTSTART:20270113T210000Z
 DTEND:20270114T013000Z
 SUMMARY:Mahjong 101
@@ -13,7 +13,7 @@ LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
 DESCRIPTION:A small-group lesson for complete beginners. Choose the 4 to 6 
  PM session or the 6:30 to 8:30 PM one.\n\nCost: $50\, materials included\n
  https://souljoels.com/shop/tickets/mahjong101january13th/
-URL:https://payxdre.github.io/btown-area-events/events/mahjong-101-2027-01-
+URL:https://payxdre.github.io/Btown-Area-Events/events/mahjong-101-2027-01-
  13-c2906a/
 END:VEVENT
 END:VCALENDAR

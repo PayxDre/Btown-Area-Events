@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:4b5183e7-abbe-4c0c-b1c4-e5a66506332c-20261226T220000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104355Z
 DTSTART:20261226T220000Z
 DTEND:20261226T233000Z
 SUMMARY:Cheer Dad Comedy Show with Jay Yoder
@@ -14,7 +14,7 @@ DESCRIPTION:An early stand-up show from teacher and touring comic Jay Yoder
  \, known for his Cheer Dad videos. The page gives no age limit\, so ask be
  fore bringing kids.\n\nCost: $20\, or $30 for closer seats\nhttps://souljo
  els.com/shop/tickets/cheerdadjayyoder/
-URL:https://payxdre.github.io/btown-area-events/events/cheer-dad-comedy-sho
+URL:https://payxdre.github.io/Btown-Area-Events/events/cheer-dad-comedy-sho
  w-with-jay-yoder-2026-12-26-113cfd/
 END:VEVENT
 END:VCALENDAR

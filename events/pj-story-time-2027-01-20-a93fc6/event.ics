@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:445033fc-45a5-412d-8cc7-8d1b5860dd74-20270120T230000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104354Z
 DTSTART:20270120T230000Z
 DTEND:20270121T003000Z
 SUMMARY:PJ Story Time
@@ -14,7 +14,7 @@ LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
 DESCRIPTION:Come in pajamas for calm stories\, a craft and a snack. For age
  s 0 to 6. Sign up at berkslibraries.org/boyertown-events.\n\nCost: Free\nh
  ttps://www.boyertownborough.org/Calendar.aspx?EID=974
-URL:https://payxdre.github.io/btown-area-events/events/pj-story-time-2027-0
+URL:https://payxdre.github.io/Btown-Area-Events/events/pj-story-time-2027-0
  1-20-a93fc6/
 END:VEVENT
 END:VCALENDAR

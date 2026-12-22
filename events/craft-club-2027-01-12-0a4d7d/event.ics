@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:1475ed8e-7636-4f8c-9527-888ed0e8bb53-20270112T160000Z@threetowns
-DTSTAMP:20261222T104102Z
+DTSTAMP:20261222T104354Z
 DTSTART:20270112T160000Z
 DTEND:20270112T173000Z
 SUMMARY:Craft Club
@@ -14,7 +14,7 @@ LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
 DESCRIPTION:A relaxed craft morning with supplies included. It runs only if
   at least four people sign up. Sign up at berkslibraries.org/boyertown-eve
  nts.\n\nCost: Free\nhttps://www.boyertownborough.org/Calendar.aspx?EID=963
-URL:https://payxdre.github.io/btown-area-events/events/craft-club-2027-01-1
+URL:https://payxdre.github.io/Btown-Area-Events/events/craft-club-2027-01-1
  2-0a4d7d/
 END:VEVENT
 END:VCALENDAR

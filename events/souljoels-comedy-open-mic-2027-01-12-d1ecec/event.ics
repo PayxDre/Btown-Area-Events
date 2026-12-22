@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:e8dc7a52-bca5-4597-a446-bceefe70996b-20270113T000000Z@threetowns
-DTSTAMP:20261222T104102Z
+DTSTAMP:20261222T104354Z
 DTSTART:20270113T000000Z
 DTEND:20270113T020000Z
 SUMMARY:SoulJoel's Comedy Open Mic
@@ -13,7 +13,7 @@ LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
 DESCRIPTION:Comics get five minutes each to try new jokes. Free for perform
  ers and the audience. Sign-ups start at 6:30 PM in Gatsby's Pub.\n\nCost: 
  Free\nhttps://souljoels.com/shop/tickets/comedyopenmicjan12th/
-URL:https://payxdre.github.io/btown-area-events/events/souljoels-comedy-ope
+URL:https://payxdre.github.io/Btown-Area-Events/events/souljoels-comedy-ope
  n-mic-2027-01-12-d1ecec/
 END:VEVENT
 END:VCALENDAR

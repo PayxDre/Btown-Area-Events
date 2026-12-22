@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:57c499a7-e2c5-4099-bd37-e295dbd6847f-20270115T230000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104354Z
 DTSTART:20270115T230000Z
 DTEND:20270116T040000Z
 SUMMARY:Friday Night Line Dancing
@@ -14,7 +14,7 @@ DESCRIPTION:A longer Friday version of the Tuesday night\, with an hour of
  beginner lessons from 6 PM. Online tickets currently show as unavailable\,
   so ask before you go.\n\nCost: $10 in advance\, $15 at the door\nhttps://
  souljoels.com/shop/tickets/fridaylinedancingjanuary/
-URL:https://payxdre.github.io/btown-area-events/events/friday-night-line-da
+URL:https://payxdre.github.io/Btown-Area-Events/events/friday-night-line-da
  ncing-2027-01-15-a43856/
 END:VEVENT
 END:VCALENDAR

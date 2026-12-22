@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:a180ce1d-0057-46d1-b0b4-91c01e1a9992-20270114T233000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104354Z
 DTSTART:20270114T233000Z
 DTEND:20270115T010000Z
 SUMMARY:Silent Book Club at Ridgewood Winery
@@ -13,7 +13,7 @@ LOCATION:Ridgewood Winery\, 215 Township Line Rd\, Boyertown\, PA 19512
 DESCRIPTION:Bring your own book and snacks and read quietly in good company
   at the winery.\n\nCost: Free to attend\, pay for drinks\nhttps://www.boye
  rtownborough.org/Calendar.aspx?EID=971
-URL:https://payxdre.github.io/btown-area-events/events/silent-book-club-at-
+URL:https://payxdre.github.io/Btown-Area-Events/events/silent-book-club-at-
  ridgewood-winery-2027-01-14-275ff9/
 END:VEVENT
 END:VCALENDAR

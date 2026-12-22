@@ -5,7 +5,7 @@ CALSCALE:GREGORIAN
 METHOD:PUBLISH
 BEGIN:VEVENT
 UID:5c26e1d1-73d1-4000-870c-9a38385bd296-20270109T000000Z@threetowns
-DTSTAMP:20261222T104103Z
+DTSTAMP:20261222T104355Z
 DTSTART:20270109T000000Z
 DTEND:20270109T013000Z
 SUMMARY:Tier One Tales with Rob O'Neill
@@ -13,7 +13,7 @@ LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
 DESCRIPTION:The former Navy SEAL Team 6 member tells stories from his missi
  ons. Everyone is seated\, and doors open at 6 PM.\n\nCost: $40 to $75\nhtt
  ps://souljoels.com/shop/tickets/tieronetales/
-URL:https://payxdre.github.io/btown-area-events/events/tier-one-tales-with-
+URL:https://payxdre.github.io/Btown-Area-Events/events/tier-one-tales-with-
  rob-oneill-2027-01-08-45c800/
 END:VEVENT
 END:VCALENDAR
