@@ -770,6 +770,51 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "\"Friends\" Holiday Exhibition at Studio B",
+  "town": "boyertown",
+  "startTime": "2026-12-22T05:00:00.000Z",
+  "endTime": "2027-01-25T04:59:00.000Z",
+  "allDay": true,
+  "venueName": "Studio B Art Gallery",
+  "address": "39A E Philadelphia Ave, Boyertown, PA 19512",
+  "lat": 40.33308,
+  "lng": -75.63647,
+  "setting": "indoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "seasonal",
+   "museums"
+  ],
+  "timeWindows": [
+   "flexible"
+  ],
+  "description": "A holiday show of work by local artists, up through January 24. Listed hours are noon to 4 PM, but the listing doesn't say which days the gallery is open. Check before you go, especially around the holidays.",
+  "sourceUrl": "https://allevents.in/boyertown/friends-holiday-exhibition/200031279818350",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T11:06:44.123Z",
+  "id": "e74a860a-bc90-4c3f-86df-82e7d95cee92",
+  "slug": "friends-holiday-exhibition-at-studio-b-2026-12-22-177cdd",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T11:06:44.123Z",
+  "updatedAt": "2026-12-22T11:06:44.123Z"
+ },
+ {
   "title": "All Ages Line Dancing with Boot Scootin Becky",
   "town": "pottstown",
   "startTime": "2026-12-22T23:30:00.000Z",
@@ -952,6 +997,95 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Christmas Eve Candlelight Service at 242 Community Church",
+  "town": "boyertown",
+  "startTime": "2026-12-24T21:00:00.000Z",
+  "endTime": null,
+  "allDay": false,
+  "venueName": "242 Community Church",
+  "address": "275 Mill St, Boyertown, PA 19512",
+  "lat": null,
+  "lng": null,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "seasonal"
+  ],
+  "timeWindows": [
+   "late-afternoon"
+  ],
+  "description": "A late-afternoon Christmas Eve candlelight service. We only have this from an events listing, which gives no end time, so check with the church before you go.",
+  "sourceUrl": "https://allevents.in/boyertown/christmas-eve-candlelight-service/200031348341629",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T11:06:44.123Z",
+  "id": "639f8ecd-a20e-4eb4-b83d-cc115e8ddaf0",
+  "slug": "christmas-eve-candlelight-service-at-242-community-church-2026-12-24-81af39",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T11:06:44.123Z",
+  "updatedAt": "2026-12-22T11:06:44.123Z"
+ },
+ {
+  "title": "Free Christmas Day Meal at St. John's",
+  "town": "boyertown",
+  "startTime": "2026-12-25T16:30:00.000Z",
+  "endTime": "2026-12-25T18:00:00.000Z",
+  "allDay": false,
+  "venueName": "St. John's Lutheran Church Fellowship Hall",
+  "address": "45 N Reading Ave, Boyertown, PA 19512",
+  "lat": 40.33495,
+  "lng": -75.63643,
+  "setting": "indoor",
+  "costLabel": "Free",
+  "isFree": true,
+  "priceMin": 0,
+  "ageGroups": [
+   "all-ages"
+  ],
+  "categories": [
+   "seasonal",
+   "food-family"
+  ],
+  "timeWindows": [
+   "morning"
+  ],
+  "description": "A free community meal at midday on Christmas. We couldn't reach the church's own page to confirm this year's details, so call ahead and ask whether you need to reserve.",
+  "sourceUrl": "https://allevents.in/boyertown/christmas-day-meal/200031091975500",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T11:06:44.123Z",
+  "id": "4e6ec0b7-7d21-47aa-9e0f-04744228b529",
+  "slug": "free-christmas-day-meal-at-st-johns-2026-12-25-b90b7a",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T11:06:44.123Z",
+  "updatedAt": "2026-12-22T11:06:44.123Z"
+ },
+ {
   "title": "Cheer Dad Comedy Show with Jay Yoder",
   "town": "pottstown",
   "startTime": "2026-12-26T22:00:00.000Z",
@@ -1038,6 +1172,51 @@
   "lockedFields": [],
   "createdAt": "2026-12-22T10:39:32.152Z",
   "updatedAt": "2026-12-22T10:39:32.152Z"
+ },
+ {
+  "title": "Saturday Karaoke at Barrel & Ale",
+  "town": "boyertown",
+  "startTime": "2026-12-27T00:00:00.000Z",
+  "endTime": "2026-12-27T04:00:00.000Z",
+  "allDay": false,
+  "venueName": "Barrel & Ale",
+  "address": "961 N Reading Ave, Boyertown, PA 19512",
+  "lat": 40.35108,
+  "lng": -75.63498,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "live-music",
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Bar karaoke hosted by DJ KP. One directory shows the bar as closed, and it's a holiday weekend, so call before you go.",
+  "sourceUrl": "https://allevents.in/boyertown/saturday-karaoke-at-barrel-and-ale-boyertown-pa/200031320597725",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "walk_in",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T11:06:44.123Z",
+  "id": "7207addd-134d-491c-95fd-6ece9b694162",
+  "slug": "saturday-karaoke-at-barrel-and-ale-2026-12-26-f86d4c",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T11:06:44.123Z",
+  "updatedAt": "2026-12-22T11:06:44.123Z"
  },
  {
   "title": "The Amish Outlaws",
@@ -2180,6 +2359,50 @@
   "updatedAt": "2026-12-22T10:39:32.152Z"
  },
  {
+  "title": "Young Artist Workshop at Studio B",
+  "town": "boyertown",
+  "startTime": "2027-01-09T14:30:00.000Z",
+  "endTime": "2027-01-09T15:45:00.000Z",
+  "allDay": false,
+  "venueName": "Studio B Art Gallery",
+  "address": "39A E Philadelphia Ave, Boyertown, PA 19512",
+  "lat": 40.33308,
+  "lng": -75.63647,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "elementary"
+  ],
+  "categories": [
+   "crafts"
+  ],
+  "timeWindows": [
+   "morning"
+  ],
+  "description": "A Saturday morning art workshop for kids at the downtown gallery. The listing gives no ages, price or sign-up details, so contact Studio B before you go.",
+  "sourceUrl": "https://allevents.in/boyertown/young-artist-workshop/200031283889003",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "advance_required",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T11:06:44.123Z",
+  "id": "bd6a0e2d-bc63-49da-9d38-0224e100563e",
+  "slug": "young-artist-workshop-at-studio-b-2027-01-09-8b08ab",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T11:06:44.123Z",
+  "updatedAt": "2026-12-22T11:06:44.123Z"
+ },
+ {
   "title": "Winter Seed Sowing Workshop",
   "town": "boyertown",
   "startTime": "2027-01-09T16:00:00.000Z",
@@ -2267,6 +2490,50 @@
   "lockedFields": [],
   "createdAt": "2026-12-22T10:39:32.152Z",
   "updatedAt": "2026-12-22T10:39:32.152Z"
+ },
+ {
+  "title": "Next Stop Comedy at The VIBE Cafe",
+  "town": "pottstown",
+  "startTime": "2027-01-10T00:00:00.000Z",
+  "endTime": null,
+  "allDay": false,
+  "venueName": "The VIBE Cafe",
+  "address": "249 E High St, Pottstown, PA 19464",
+  "lat": 40.24552,
+  "lng": -75.64861,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "shows"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "A stand-up comedy night at a downtown cafe. Tickets are on Eventbrite. We couldn't confirm the price or age policy, so check the ticket page.",
+  "sourceUrl": "https://www.eventbrite.com/e/next-stop-comedy-at-the-vibe-cafe-pottstown-pa-tickets-2000876759249",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "available",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T11:06:44.123Z",
+  "id": "c5b61e68-e134-415a-a97b-91be1b6f0168",
+  "slug": "next-stop-comedy-at-the-vibe-cafe-2027-01-09-d3c0ff",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T11:06:44.123Z",
+  "updatedAt": "2026-12-22T11:06:44.123Z"
  },
  {
   "title": "Craft Club",
@@ -3085,6 +3352,51 @@
   "lockedFields": [],
   "createdAt": "2026-12-22T10:39:32.152Z",
   "updatedAt": "2026-12-22T10:39:32.152Z"
+ },
+ {
+  "title": "Tommy Conwell at Union Jack's",
+  "town": "boyertown",
+  "startTime": "2027-01-17T00:00:00.000Z",
+  "endTime": null,
+  "allDay": false,
+  "venueName": "Union Jack's Inn on the Manatawny",
+  "address": "546 Manatawny Rd, Boyertown, PA 19512",
+  "lat": 40.36451,
+  "lng": -75.73152,
+  "setting": "indoor",
+  "costLabel": "Not listed. Check with the organizer",
+  "isFree": false,
+  "priceMin": null,
+  "ageGroups": [
+   "adults"
+  ],
+  "categories": [
+   "live-music",
+   "food-adult"
+  ],
+  "timeWindows": [
+   "evening"
+  ],
+  "description": "Live music from Tommy Conwell. Reservations are recommended. The listing gives only the street address, which matches Union Jack's, and no price or age policy, so call to confirm.",
+  "sourceUrl": "https://allevents.in/boyertown/tommy-conwell/200031125878302",
+  "imageUrl": null,
+  "imageCredit": null,
+  "ticketStatus": "limited",
+  "status": "check_source",
+  "sellOutRisk": false,
+  "registrationDeadline": null,
+  "isStanding": false,
+  "openDays": [],
+  "closedDates": [],
+  "hoursNote": null,
+  "verifiedAt": "2026-12-22T11:06:44.123Z",
+  "id": "e38f5858-10ee-4177-b285-895afaf7452c",
+  "slug": "tommy-conwell-at-union-jacks-2027-01-16-5f9b4d",
+  "editorsPick": false,
+  "publishState": "published",
+  "lockedFields": [],
+  "createdAt": "2026-12-22T11:06:44.123Z",
+  "updatedAt": "2026-12-22T11:06:44.123Z"
  },
  {
   "title": "Literary Lounge Book Club",
