@@ -2,7 +2,7 @@
 
 Events in Boyertown (19512), Gilbertsville (19525) and Pottstown (19464), PA.
 
-**Site:** https://payxdre.github.io/btown-area-events/
+**Site:** https://payxdre.github.io/Btown-Area-Events/
 
 The site is plain files on GitHub Pages: no database, no hosting account, no keys. Claude searches twice a week, saves what it finds in `data/events.json`, and publishes. The steps are in [docs/SCOUTING.md](docs/SCOUTING.md).
 
@@ -14,7 +14,7 @@ Repo **Settings > Pages**. Under "Build and deployment", set Source to **Deploy 
 
 | Command | What it does |
 |---|---|
-| `npm run dev` | Preview at http://localhost:3000/btown-area-events/ |
+| `npm run dev` | Preview at http://localhost:3000/Btown-Area-Events/ |
 | `npm run events -- file.json` | Check and add events (`--hold`, `--dry-run`) |
 | `npm run photo -- picture.jpg short-name` | Shrink a photo and save it |
 | `npm run publish-site` | Build and put the site online |
