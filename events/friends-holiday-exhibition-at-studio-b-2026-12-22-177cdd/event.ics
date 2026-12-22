@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e74a860a-bc90-4c3f-86df-82e7d95cee92-20261222T050000Z@threetowns
+DTSTAMP:20261222T110706Z
+DTSTART:20261222T050000Z
+DTEND:20270125T045900Z
+SUMMARY:"Friends" Holiday Exhibition at Studio B
+LOCATION:Studio B Art Gallery\, 39A E Philadelphia Ave\, Boyertown\, PA 195
+ 12
+DESCRIPTION:A holiday show of work by local artists\, up through January 24
+ . Listed hours are noon to 4 PM\, but the listing doesn't say which days t
+ he gallery is open. Check before you go\, especially around the holidays.\
+ n\nCost: Free\nhttps://allevents.in/boyertown/friends-holiday-exhibition/2
+ 00031279818350
+URL:https://payxdre.github.io/Btown-Area-Events/events/friends-holiday-exhi
+ bition-at-studio-b-2026-12-22-177cdd/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bd6a0e2d-bc63-49da-9d38-0224e100563e-20270109T143000Z@threetowns
+DTSTAMP:20261222T110706Z
+DTSTART:20270109T143000Z
+DTEND:20270109T154500Z
+SUMMARY:Young Artist Workshop at Studio B
+LOCATION:Studio B Art Gallery\, 39A E Philadelphia Ave\, Boyertown\, PA 195
+ 12
+DESCRIPTION:A Saturday morning art workshop for kids at the downtown galler
+ y. The listing gives no ages\, price or sign-up details\, so contact Studi
+ o B before you go.\n\nCost: Not listed. Check with the organizer\nhttps://
+ allevents.in/boyertown/young-artist-workshop/200031283889003
+URL:https://payxdre.github.io/Btown-Area-Events/events/young-artist-worksho
+ p-at-studio-b-2027-01-09-8b08ab/
+END:VEVENT
+END:VCALENDAR

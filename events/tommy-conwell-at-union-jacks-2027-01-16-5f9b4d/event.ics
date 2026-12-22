@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e38f5858-10ee-4177-b285-895afaf7452c-20270117T000000Z@threetowns
+DTSTAMP:20261222T110706Z
+DTSTART:20270117T000000Z
+DTEND:20270117T013000Z
+SUMMARY:Tommy Conwell at Union Jack's
+LOCATION:Union Jack's Inn on the Manatawny\, 546 Manatawny Rd\, Boyertown\,
+  PA 19512
+DESCRIPTION:Live music from Tommy Conwell. Reservations are recommended. Th
+ e listing gives only the street address\, which matches Union Jack's\, and
+  no price or age policy\, so call to confirm.\n\nCost: Not listed. Check w
+ ith the organizer\nhttps://allevents.in/boyertown/tommy-conwell/2000311258
+ 78302
+URL:https://payxdre.github.io/Btown-Area-Events/events/tommy-conwell-at-uni
+ on-jacks-2027-01-16-5f9b4d/
+END:VEVENT
+END:VCALENDAR

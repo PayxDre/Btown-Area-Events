@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:639f8ecd-a20e-4eb4-b83d-cc115e8ddaf0-20261224T210000Z@threetowns
+DTSTAMP:20261222T110706Z
+DTSTART:20261224T210000Z
+DTEND:20261224T223000Z
+SUMMARY:Christmas Eve Candlelight Service at 242 Community Church
+LOCATION:242 Community Church\, 275 Mill St\, Boyertown\, PA 19512
+DESCRIPTION:A late-afternoon Christmas Eve candlelight service. We only hav
+ e this from an events listing\, which gives no end time\, so check with th
+ e church before you go.\n\nCost: Not listed. Check with the organizer\nhtt
+ ps://allevents.in/boyertown/christmas-eve-candlelight-service/200031348341
+ 629
+URL:https://payxdre.github.io/Btown-Area-Events/events/christmas-eve-candle
+ light-service-at-242-community-church-2026-12-24-81af39/
+END:VEVENT
+END:VCALENDAR

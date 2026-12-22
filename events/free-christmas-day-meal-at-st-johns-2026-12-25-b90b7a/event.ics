@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:4e6ec0b7-7d21-47aa-9e0f-04744228b529-20261225T163000Z@threetowns
+DTSTAMP:20261222T110706Z
+DTSTART:20261225T163000Z
+DTEND:20261225T180000Z
+SUMMARY:Free Christmas Day Meal at St. John's
+LOCATION:St. John's Lutheran Church Fellowship Hall\, 45 N Reading Ave\, Bo
+ yertown\, PA 19512
+DESCRIPTION:A free community meal at midday on Christmas. We couldn't reach
+  the church's own page to confirm this year's details\, so call ahead and 
+ ask whether you need to reserve.\n\nCost: Free\nhttps://allevents.in/boyer
+ town/christmas-day-meal/200031091975500
+URL:https://payxdre.github.io/Btown-Area-Events/events/free-christmas-day-m
+ eal-at-st-johns-2026-12-25-b90b7a/
+END:VEVENT
+END:VCALENDAR

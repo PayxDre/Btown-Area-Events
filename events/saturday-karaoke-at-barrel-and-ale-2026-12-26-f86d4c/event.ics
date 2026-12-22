@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7207addd-134d-491c-95fd-6ece9b694162-20261227T000000Z@threetowns
+DTSTAMP:20261222T110706Z
+DTSTART:20261227T000000Z
+DTEND:20261227T040000Z
+SUMMARY:Saturday Karaoke at Barrel & Ale
+LOCATION:Barrel & Ale\, 961 N Reading Ave\, Boyertown\, PA 19512
+DESCRIPTION:Bar karaoke hosted by DJ KP. One directory shows the bar as clo
+ sed\, and it's a holiday weekend\, so call before you go.\n\nCost: Not lis
+ ted. Check with the organizer\nhttps://allevents.in/boyertown/saturday-kar
+ aoke-at-barrel-and-ale-boyertown-pa/200031320597725
+URL:https://payxdre.github.io/Btown-Area-Events/events/saturday-karaoke-at-
+ barrel-and-ale-2026-12-26-f86d4c/
+END:VEVENT
+END:VCALENDAR
