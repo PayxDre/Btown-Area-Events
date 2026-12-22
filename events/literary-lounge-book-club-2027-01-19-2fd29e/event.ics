@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:e4470191-957f-45c1-8020-03838ee5fdc4-20270119T220000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270119T220000Z
+DTEND:20270119T233000Z
+SUMMARY:Literary Lounge Book Club
+LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
+ 512
+DESCRIPTION:An evening book club. This month is The Bookbinder's Secret by 
+ A.D. Bell. Sign up at berkslibraries.org/boyertown-events.\n\nCost: Free\n
+ https://www.boyertownborough.org/Calendar.aspx?EID=973
+URL:https://payxdre.github.io/btown-area-events/events/literary-lounge-book
+ -club-2027-01-19-2fd29e/
+END:VEVENT
+END:VCALENDAR

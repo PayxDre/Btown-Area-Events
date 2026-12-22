@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:816c439e-2cce-4b32-bfb5-6e57364de164-20270109T140000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270109T140000Z
+DTEND:20270110T200000Z
+SUMMARY:Christmas Tree Recycling
+LOCATION:Althouse Arboretum\, 1794 Gilbertsville Rd\, Pottstown\, PA 19464
+DESCRIPTION:Bring your Christmas tree to the arboretum\, Saturday or Sunday
+ . They also collect broken light strings. Take ornaments and the stand off
+  first.\n\nCost: Free\nhttps://www.green-allies.org/calendar/
+URL:https://payxdre.github.io/btown-area-events/events/christmas-tree-recyc
+ ling-2027-01-09-80c03a/
+END:VEVENT
+END:VCALENDAR

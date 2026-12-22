@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:043503ae-0695-4f3c-a0aa-db33cfa262d3-20270121T000000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270121T000000Z
+DTEND:20270121T020000Z
+SUMMARY:Gilligan's Island Bingo for the Carousel
+LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:All money goes to the Carousel at Pottstown. $10 covers at leas
+ t ten rounds with cash prizes\, and costumes are welcome. Doors open at 5 
+ PM and the first game is at 7. Bring cash.\n\nCost: $10 for a set of cards
+ \nhttps://souljoels.com/shop/tickets/gillgansislandbingo/
+URL:https://payxdre.github.io/btown-area-events/events/gilligans-island-bin
+ go-for-the-carousel-2027-01-20-e7a4ab/
+END:VEVENT
+END:VCALENDAR

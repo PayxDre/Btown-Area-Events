@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:8ab76f21-ea21-430d-bb0b-fc1d5c635705-20270114T003000Z@threetowns
+DTSTAMP:20261222T104102Z
+DTSTART:20270114T003000Z
+DTEND:20270114T020000Z
+SUMMARY:Comedian Marcus Monroe
+LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:High-energy stand-up from a New York comic. Doors open at 7 PM.
+ \n\nCost: $20\, or $30 for closer seats\nhttps://souljoels.com/shop/ticket
+ s/marcusmonroe/
+URL:https://payxdre.github.io/btown-area-events/events/comedian-marcus-monr
+ oe-2027-01-13-da7653/
+END:VEVENT
+END:VCALENDAR

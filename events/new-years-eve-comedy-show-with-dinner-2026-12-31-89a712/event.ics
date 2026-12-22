@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:9b3d5e03-702b-43bb-847d-1d0d5bbed994-20261231T230000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20261231T230000Z
+DTEND:20270101T023000Z
+SUMMARY:New Year's Eve Comedy Show with Dinner
+LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:Anthony DeVito and Greg Stone share the bill. The dinner buffet
+  runs 6 to 7 PM and there's a champagne toast after the show. Prices went 
+ up on December 1\, so check the total at checkout.\n\nCost: $100 with dinn
+ er. $125 to stay for the band\nhttps://souljoels.com/shop/tickets/nyedoubl
+ ecomedyshow/
+URL:https://payxdre.github.io/btown-area-events/events/new-years-eve-comedy
+ -show-with-dinner-2026-12-31-89a712/
+END:VEVENT
+END:VCALENDAR

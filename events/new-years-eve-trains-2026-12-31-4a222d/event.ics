@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:046936d6-2150-4b08-bd46-e2b62be1be01-20261231T050000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20261231T050000Z
+DTEND:20270101T045900Z
+SUMMARY:New Year's Eve Trains
+LOCATION:Colebrookdale Railroad\, 64 S Washington St\, Boyertown\, PA 19512
+DESCRIPTION:Two vintage rides: a two-hour dinner train for all ages\, and a
+  90-minute trip with hors d'oeuvres and a champagne toast for ages 13 and 
+ up. Departure times are only on the booking page.\n\nCost: From $45 for ho
+ rs d'oeuvres\, from $50 for dinner\nhttps://www.colebrookdalerailroad.com/
+ excursions/
+URL:https://payxdre.github.io/btown-area-events/events/new-years-eve-trains
+ -2026-12-31-4a222d/
+END:VEVENT
+END:VCALENDAR

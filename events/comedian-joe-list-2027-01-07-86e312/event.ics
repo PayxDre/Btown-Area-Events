@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:868601ec-06b3-462d-8f03-e043787b5e81-20270108T003000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270108T003000Z
+DTEND:20270108T020000Z
+SUMMARY:Comedian Joe List
+LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:Joe List runs through the hour he's about to film as a special.
+  The page says 7:30 PM in one place and 8 PM in another\, so check your ti
+ cket.\n\nCost: $20\, or $30 for closer seats\nhttps://souljoels.com/shop/t
+ ickets/joelist/
+URL:https://payxdre.github.io/btown-area-events/events/comedian-joe-list-20
+ 27-01-07-86e312/
+END:VEVENT
+END:VCALENDAR

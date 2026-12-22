@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ccb0b33c-1092-4dba-8967-ea61710cdad0-20270113T000000Z@threetowns
+DTSTAMP:20261222T104102Z
+DTSTART:20270113T000000Z
+DTEND:20270113T030000Z
+SUMMARY:Free Music Open Mic at Gatsby's Pub
+LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:Local musicians take turns inside Gatsby's Pub at SunnyBrook\, 
+ hosted by Mike McVey. Free to play or listen. Sign-ups start at 6:30 PM.\n
+ \nCost: Free\nhttps://souljoels.com/shop/tickets/freemusicopenmicjan12th/
+URL:https://payxdre.github.io/btown-area-events/events/free-music-open-mic-
+ at-gatsbys-pub-2027-01-12-f038e5/
+END:VEVENT
+END:VCALENDAR

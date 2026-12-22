@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0def6742-8a2f-4202-a620-a79e93c906e6-20270119T233000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270119T233000Z
+DTEND:20270120T033000Z
+SUMMARY:All Ages Line Dancing with Boot Scootin Becky
+LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:Beginner lesson from 6:30 to 7 PM\, then open dancing in the bi
+ g SunnyBrook ballroom until 10:30. All ages and all levels. Food comes fro
+ m Gatsby's Pub until 8:30.\n\nCost: $10\nhttps://souljoels.com/shop/ticket
+ s/linedancingjanuary19th/
+URL:https://payxdre.github.io/btown-area-events/events/all-ages-line-dancin
+ g-with-boot-scootin-becky-2027-01-19-7743bb/
+END:VEVENT
+END:VCALENDAR

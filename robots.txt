@@ -1,0 +1,4 @@
+User-Agent: *
+Allow: /
+
+Sitemap: https://payxdre.github.io/btown-area-events/sitemap.xml

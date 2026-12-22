@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7da8c15f-ceac-46d7-b06d-145c2bb69c3e-20270122T163000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270122T163000Z
+DTEND:20270122T180000Z
+SUMMARY:Preschool Story Time
+LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
+ 512
+DESCRIPTION:A book and a craft for ages 3 to 5. Signing up is encouraged bu
+ t not required.\n\nCost: Free\nhttps://www.boyertownborough.org/Calendar.a
+ spx?EID=960
+URL:https://payxdre.github.io/btown-area-events/events/preschool-story-time
+ -2027-01-22-03e4c3/
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:bf52d0d4-3708-436d-ac2f-e9a55ad2cf74-20270115T000000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270115T000000Z
+DTEND:20270117T030000Z
+SUMMARY:Patrick Warburton (5 shows)
+LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:Puddy from Seinfeld does five shows over three nights: Thursday
+  at 7 PM\, then Friday and Saturday at 6 and 8:30 PM. Pick your show when 
+ you buy.\n\nCost: $40 to $75\nhttps://souljoels.com/shop/tickets/patrickwa
+ rburton/
+URL:https://payxdre.github.io/btown-area-events/events/patrick-warburton-5-
+ shows-2027-01-14-22eb88/
+END:VEVENT
+END:VCALENDAR

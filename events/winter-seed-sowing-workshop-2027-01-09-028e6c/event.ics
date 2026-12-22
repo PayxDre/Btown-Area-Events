@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:82f19f1b-b3f8-44ad-a50a-550f9f808bc5-20270109T160000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270109T160000Z
+DTEND:20270109T173000Z
+SUMMARY:Winter Seed Sowing Workshop
+LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
+ 512
+DESCRIPTION:Master Gardeners show you how to start native seeds outdoors in
+  milk jugs. Bring a clean\, empty gallon jug. Check the page for sign-up d
+ etails.\n\nCost: Free\nhttps://www.boyertownborough.org/Calendar.aspx?EID=
+ 962
+URL:https://payxdre.github.io/btown-area-events/events/winter-seed-sowing-w
+ orkshop-2027-01-09-028e6c/
+END:VEVENT
+END:VCALENDAR

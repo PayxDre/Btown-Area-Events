@@ -1,0 +1,22 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ef2c7f35-0e10-429b-8274-f1afb3f2ed76-20270116T210000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270116T210000Z
+DTEND:20270116T223000Z
+SUMMARY:Colonial Tavern Night
+LOCATION:Boyertown Museum of Historic Vehicles\, 85 S Walnut St\, Boyertown
+ \, PA 19512
+DESCRIPTION:The Historical Society's yearly benefit dinner\, held among the
+  old cars at the vehicle museum. Tickets come from the Historical Society.
+ \n\nCost: Ticketed. See the event page for the price\nhttps://www.pottstow
+ nfoundation.org/2026/20-things-to-do-in-pottstown-and-boyertown-this-winte
+ r/
+URL:https://payxdre.github.io/btown-area-events/events/colonial-tavern-nigh
+ t-2027-01-16-8b6687/
+END:VEVENT
+END:VCALENDAR

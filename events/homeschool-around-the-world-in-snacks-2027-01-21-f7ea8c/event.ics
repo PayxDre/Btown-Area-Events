@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:7cc71cb3-0385-435c-88d9-9d5ac8439896-20270121T160000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270121T160000Z
+DTEND:20270121T173000Z
+SUMMARY:Homeschool: Around the World in Snacks
+LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
+ 512
+DESCRIPTION:Ages 6 to 12 try candy\, chips and drinks from other countries 
+ and take home recipes. Ask about allergies first. Sign up at berkslibrarie
+ s.org/boyertown-events.\n\nCost: Free\nhttps://www.boyertownborough.org/Ca
+ lendar.aspx?EID=975
+URL:https://payxdre.github.io/btown-area-events/events/homeschool-around-th
+ e-world-in-snacks-2027-01-21-f7ea8c/
+END:VEVENT
+END:VCALENDAR

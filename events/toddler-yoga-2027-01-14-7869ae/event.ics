@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:0782ecdc-b144-4156-86c0-e37014730801-20270114T153000Z@threetowns
+DTSTAMP:20261222T104102Z
+DTSTART:20270114T153000Z
+DTEND:20270114T170000Z
+SUMMARY:Toddler Yoga
+LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
+ 512
+DESCRIPTION:Silly\, gentle yoga with music and breathing games for ages 2 t
+ o 5. Sign up at berkslibraries.org/boyertown-events.\n\nCost: Free\nhttps:
+ //www.boyertownborough.org/Calendar.aspx?EID=969
+URL:https://payxdre.github.io/btown-area-events/events/toddler-yoga-2027-01
+ -14-7869ae/
+END:VEVENT
+END:VCALENDAR

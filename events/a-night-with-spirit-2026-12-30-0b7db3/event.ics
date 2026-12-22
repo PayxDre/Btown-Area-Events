@@ -1,0 +1,19 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:a3eff6f2-e6eb-473f-9b0a-c161edeafd76-20261231T000000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20261231T000000Z
+DTEND:20261231T013000Z
+SUMMARY:A Night with Spirit
+LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:Two psychic mediums\, Nicole Angel and Theresa Roba\, give read
+ ings to the room. Doors open at 6:30 PM.\n\nCost: $30\nhttps://souljoels.c
+ om/shop/tickets/spiritdec30th/
+URL:https://payxdre.github.io/btown-area-events/events/a-night-with-spirit-
+ 2026-12-30-0b7db3/
+END:VEVENT
+END:VCALENDAR

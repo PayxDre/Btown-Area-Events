@@ -1,0 +1,20 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:ee6686a6-a629-4000-8f4f-74c171876cc4-20270104T151500Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270104T151500Z
+DTEND:20270104T164500Z
+SUMMARY:Monday Morning Book Club
+LOCATION:Boyertown Community Library\, 24 N Reading Ave\, Boyertown\, PA 19
+ 512
+DESCRIPTION:January's book is Remainders of the Day by Shaun Bythell. The l
+ ibrary can get you a copy.\n\nCost: Free\nhttps://www.boyertownborough.org
+ /Calendar.aspx?EID=934
+URL:https://payxdre.github.io/btown-area-events/events/monday-morning-book-
+ club-2027-01-04-d2ef9f/
+END:VEVENT
+END:VCALENDAR

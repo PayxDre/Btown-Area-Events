@@ -1,0 +1,21 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Three Towns//Events//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+BEGIN:VEVENT
+UID:b16250af-7161-418f-b88c-ed384c8c24a3-20270101T000000Z@threetowns
+DTSTAMP:20261222T104103Z
+DTSTART:20270101T000000Z
+DTEND:20270101T053000Z
+SUMMARY:New Year's Eve with The Uptown Band
+LOCATION:SunnyBrook Ballroom\, 50 Sunnybrook Rd\, Pottstown\, PA 19464
+DESCRIPTION:Dancing all night with a live band and a DJ between sets. The b
+ uffet runs 7:30 to 9 PM\, with a champagne toast at midnight. The page sti
+ ll shows $100 in one place\, so check the total at checkout.\n\nCost: $130
+  per person\, dinner buffet included\nhttps://souljoels.com/shop/tickets/t
+ heuptownbandnye/
+URL:https://payxdre.github.io/btown-area-events/events/new-years-eve-with-t
+ he-uptown-band-2026-12-31-aec45d/
+END:VEVENT
+END:VCALENDAR
